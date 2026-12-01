@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-30",
-  "generatedAt": "2026-11-30T21:01:34+00:00",
+  "asOf": "2026-12-01",
+  "generatedAt": "2026-12-01T06:03:48+00:00",
   "baselineDate": "2026-01-01",
   "buckets": {
     "sp500_software": {
@@ -12,11 +12,11 @@
           "name": "Fair Isaac",
           "currency": "USD",
           "baseline": 1643.27,
-          "last": 707.33,
+          "last": 707.19,
           "lastDate": "2026-11-30",
           "ytdPct": -56.96,
-          "fromHighPct": -57.53,
-          "fromLowPct": 19.39,
+          "fromHighPct": -57.54,
+          "fromLowPct": 19.36,
           "sparkline": [
             1643.27,
             1631.3101,
@@ -57,13 +57,13 @@
             724.38,
             728.85,
             677.64,
-            707.33
+            707.19
           ],
           "fundamentals": {
             "revenueGrowthPct": 27.4,
             "operatingMarginPct": 51.0,
             "ruleOf40": 78.4,
-            "marketCap": 15149884416
+            "marketCap": 15120378880
           }
         },
         {
@@ -77,13 +77,13 @@
           "fromHighPct": -57.97,
           "fromLowPct": 7.03,
           "sparkline": [
-            620.7095,
+            620.7096,
             627.7605,
-            518.5762,
+            518.5761,
             496.9013,
             429.654,
             394.5731,
-            354.3748,
+            354.3749,
             434.8208,
             429.8713,
             450.0544,
@@ -122,7 +122,7 @@
             "revenueGrowthPct": 12.1,
             "operatingMarginPct": 29.8,
             "ruleOf40": 41.9,
-            "marketCap": 71647854592
+            "marketCap": 71279001600
           }
         },
         {
@@ -130,11 +130,11 @@
           "name": "Oracle",
           "currency": "USD",
           "baseline": 193.13,
-          "last": 110.43,
+          "last": 110.44,
           "lastDate": "2026-11-30",
-          "ytdPct": -42.82,
-          "fromHighPct": -55.18,
-          "fromLowPct": 9.13,
+          "ytdPct": -42.81,
+          "fromHighPct": -55.17,
+          "fromLowPct": 9.14,
           "sparkline": [
             193.126,
             202.5115,
@@ -153,7 +153,7 @@
             170.6033,
             192.4562,
             180.1646,
-            189.5967,
+            189.5968,
             234.6528,
             182.8155,
             163.9809,
@@ -175,13 +175,13 @@
             126.19,
             128.38,
             110.57,
-            110.428
+            110.44
           ],
           "fundamentals": {
             "revenueGrowthPct": 29.6,
             "operatingMarginPct": 34.3,
             "ruleOf40": 63.9,
-            "marketCap": 334000062464
+            "marketCap": 344319688704
           }
         },
         {
@@ -189,11 +189,11 @@
           "name": "ServiceNow",
           "currency": "USD",
           "baseline": 147.45,
-          "last": 90.57,
+          "last": 90.68,
           "lastDate": "2026-11-30",
-          "ytdPct": -38.58,
-          "fromHighPct": -43.02,
-          "fromLowPct": 9.12,
+          "ytdPct": -38.5,
+          "fromHighPct": -42.95,
+          "fromLowPct": 9.25,
           "sparkline": [
             147.45,
             142.64,
@@ -234,13 +234,13 @@
             109.16,
             102.76,
             88.87,
-            90.57
+            90.68
           ],
           "fundamentals": {
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": 12.8,
             "ruleOf40": 33.3,
-            "marketCap": 96318701568
+            "marketCap": 94118313984
           }
         },
         {
@@ -299,7 +299,7 @@
             "revenueGrowthPct": 12.9,
             "operatingMarginPct": -8.6,
             "ruleOf40": 4.3,
-            "marketCap": 2803474688
+            "marketCap": 2844721152
           }
         },
         {
@@ -358,7 +358,7 @@
             "revenueGrowthPct": 12.9,
             "operatingMarginPct": 36.3,
             "ruleOf40": 49.2,
-            "marketCap": 91380269056
+            "marketCap": 88126554112
           }
         },
         {
@@ -366,11 +366,11 @@
           "name": "Salesforce",
           "currency": "USD",
           "baseline": 251.89,
-          "last": 193.58,
+          "last": 193.56,
           "lastDate": "2026-11-30",
-          "ytdPct": -23.15,
-          "fromHighPct": -26.76,
-          "fromLowPct": 29.18,
+          "ytdPct": -23.16,
+          "fromHighPct": -26.77,
+          "fromLowPct": 29.16,
           "sparkline": [
             251.8929,
             257.6335,
@@ -411,13 +411,13 @@
             222.2,
             218.01,
             183.31,
-            193.5785
+            193.56
           ],
           "fundamentals": {
             "revenueGrowthPct": 10.8,
             "operatingMarginPct": 21.5,
             "ruleOf40": 32.3,
-            "marketCap": 163126837248
+            "marketCap": 159299878912
           }
         },
         {
@@ -425,11 +425,11 @@
           "name": "Gartner",
           "currency": "USD",
           "baseline": 237.03,
-          "last": 183.99,
+          "last": 183.96,
           "lastDate": "2026-11-30",
-          "ytdPct": -22.38,
-          "fromHighPct": -25.82,
-          "fromLowPct": 46.34,
+          "ytdPct": -22.39,
+          "fromHighPct": -25.83,
+          "fromLowPct": 46.31,
           "sparkline": [
             237.03,
             242.3,
@@ -470,13 +470,13 @@
             204.22,
             193.0,
             172.3,
-            183.99
+            183.96
           ],
           "fundamentals": {
             "revenueGrowthPct": -1.3,
             "operatingMarginPct": 20.3,
             "ruleOf40": 19.0,
-            "marketCap": 11768457216
+            "marketCap": 11604446208
           }
         },
         {
@@ -484,17 +484,17 @@
           "name": "Ansys",
           "currency": "USD",
           "baseline": 15.22,
-          "last": 12.12,
+          "last": 12.18,
           "lastDate": "2026-11-30",
-          "ytdPct": -20.4,
-          "fromHighPct": -25.44,
+          "ytdPct": -19.97,
+          "fromHighPct": -25.05,
           "fromLowPct": 0.0,
           "sparkline": [
             15.22,
             16.25,
             16.08,
             14.3,
-            12.1153
+            12.18
           ]
         },
         {
@@ -553,7 +553,7 @@
             "revenueGrowthPct": 16.6,
             "operatingMarginPct": 28.0,
             "ruleOf40": 44.6,
-            "marketCap": 52391038976
+            "marketCap": 50244481024
           }
         },
         {
@@ -612,7 +612,7 @@
             "revenueGrowthPct": 11.2,
             "operatingMarginPct": 12.8,
             "ruleOf40": 24.0,
-            "marketCap": 43299340288
+            "marketCap": 42268803072
           }
         },
         {
@@ -671,7 +671,7 @@
             "revenueGrowthPct": 42.4,
             "operatingMarginPct": 11.0,
             "ruleOf40": 53.4,
-            "marketCap": 80500801536
+            "marketCap": 81903583232
           }
         },
         {
@@ -730,7 +730,7 @@
             "revenueGrowthPct": 23.7,
             "operatingMarginPct": 7.6,
             "ruleOf40": 31.3,
-            "marketCap": 36757942272
+            "marketCap": 36513644544
           }
         },
         {
@@ -738,11 +738,11 @@
           "name": "Tyler Technologies",
           "currency": "USD",
           "baseline": 435.83,
-          "last": 415.29,
+          "last": 415.19,
           "lastDate": "2026-11-30",
-          "ytdPct": -4.71,
-          "fromHighPct": -8.41,
-          "fromLowPct": 50.86,
+          "ytdPct": -4.74,
+          "fromHighPct": -8.43,
+          "fromLowPct": 50.83,
           "sparkline": [
             435.83,
             446.46,
@@ -783,13 +783,13 @@
             404.24,
             425.52,
             404.16,
-            415.285
+            415.19
           ],
           "fundamentals": {
             "revenueGrowthPct": 8.7,
             "operatingMarginPct": 15.7,
             "ruleOf40": 24.4,
-            "marketCap": 16797206528
+            "marketCap": 16507756544
           }
         },
         {
@@ -848,7 +848,7 @@
             "revenueGrowthPct": 22.0,
             "operatingMarginPct": 29.9,
             "ruleOf40": 51.9,
-            "marketCap": 83386523648
+            "marketCap": 84212408320
           }
         },
         {
@@ -907,7 +907,7 @@
             "revenueGrowthPct": 95.9,
             "operatingMarginPct": 45.6,
             "ruleOf40": 141.5,
-            "marketCap": 414843207680
+            "marketCap": 405735309312
           }
         },
         {
@@ -922,7 +922,7 @@
           "fromLowPct": 38.61,
           "sparkline": [
             469.0524,
-            473.2576,
+            473.2575,
             440.4594,
             429.9366,
             390.434,
@@ -942,11 +942,11 @@
             426.422,
             389.2538,
             372.5178,
-            382.8184,
+            382.8185,
             383.6353,
             392.3221,
             387.6201,
-            490.9356,
+            490.9357,
             490.5571,
             480.2223,
             512.5399,
@@ -966,7 +966,7 @@
             "revenueGrowthPct": 18.8,
             "operatingMarginPct": 47.1,
             "ruleOf40": 65.9,
-            "marketCap": 3660000002048
+            "marketCap": 3618042019840
           }
         },
         {
@@ -1025,7 +1025,7 @@
             "revenueGrowthPct": 6.4,
             "operatingMarginPct": 10.5,
             "ruleOf40": 16.9,
-            "marketCap": 13070047232
+            "marketCap": 13571964928
           }
         },
         {
@@ -1044,12 +1044,12 @@
             401.6108,
             362.2497,
             348.3552,
-            318.9881,
+            318.9882,
             335.1554,
             358.5478,
             344.167,
             351.015,
-            341.8248,
+            341.8247,
             357.034,
             356.2977,
             361.9394,
@@ -1084,7 +1084,7 @@
             "revenueGrowthPct": 7.6,
             "operatingMarginPct": 28.0,
             "ruleOf40": 35.6,
-            "marketCap": 47978201088
+            "marketCap": 47749427200
           }
         },
         {
@@ -1143,7 +1143,7 @@
             "revenueGrowthPct": -24.7,
             "operatingMarginPct": 34.6,
             "ruleOf40": 9.9,
-            "marketCap": 21461706752
+            "marketCap": 21425729536
           }
         },
         {
@@ -1202,7 +1202,7 @@
             "revenueGrowthPct": 12.2,
             "operatingMarginPct": 43.2,
             "ruleOf40": 55.4,
-            "marketCap": 18077122560
+            "marketCap": 17798283264
           }
         },
         {
@@ -1261,7 +1261,7 @@
             "revenueGrowthPct": 35.2,
             "operatingMarginPct": 2.4,
             "ruleOf40": 37.6,
-            "marketCap": 59842805760
+            "marketCap": 61687730176
           }
         },
         {
@@ -1320,7 +1320,7 @@
             "revenueGrowthPct": 5.7,
             "operatingMarginPct": 68.1,
             "ruleOf40": 73.8,
-            "marketCap": 28721940480
+            "marketCap": 28996423680
           }
         },
         {
@@ -1328,19 +1328,19 @@
           "name": "Paycom",
           "currency": "USD",
           "baseline": 151.09,
-          "last": 239.36,
+          "last": 239.51,
           "lastDate": "2026-11-30",
-          "ytdPct": 58.42,
-          "fromHighPct": -12.69,
-          "fromLowPct": 111.97,
+          "ytdPct": 58.52,
+          "fromHighPct": -12.64,
+          "fromLowPct": 112.11,
           "sparkline": [
             151.0893,
             157.5731,
             147.897,
-            133.1846,
+            133.1847,
             130.4583,
             124.2323,
-            118.3136,
+            118.3137,
             132.9566,
             125.8731,
             124.0837,
@@ -1373,13 +1373,13 @@
             262.5819,
             242.2834,
             239.5876,
-            239.36
+            239.51
           ],
           "fundamentals": {
             "revenueGrowthPct": 10.2,
             "operatingMarginPct": 33.9,
             "ruleOf40": 44.1,
-            "marketCap": 11058292736
+            "marketCap": 10786281472
           }
         },
         {
@@ -1387,11 +1387,11 @@
           "name": "Cloudflare",
           "currency": "USD",
           "baseline": 196.02,
-          "last": 331.28,
+          "last": 331.75,
           "lastDate": "2026-11-30",
-          "ytdPct": 69.0,
-          "fromHighPct": -8.21,
-          "fromLowPct": 106.8,
+          "ytdPct": 69.24,
+          "fromHighPct": -8.08,
+          "fromLowPct": 107.1,
           "sparkline": [
             196.02,
             186.39,
@@ -1432,13 +1432,13 @@
             273.62,
             315.0,
             303.68,
-            331.28
+            331.75
           ],
           "fundamentals": {
             "revenueGrowthPct": 39.2,
             "operatingMarginPct": -7.9,
             "ruleOf40": 31.3,
-            "marketCap": 106367238144
+            "marketCap": 118896631808
           }
         },
         {
@@ -1497,7 +1497,7 @@
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": 32.9,
             "ruleOf40": 53.4,
-            "marketCap": 102477316096
+            "marketCap": 106106781696
           }
         },
         {
@@ -1556,7 +1556,7 @@
             "revenueGrowthPct": 28.3,
             "operatingMarginPct": -1.3,
             "ruleOf40": 27.0,
-            "marketCap": 223845564416
+            "marketCap": 242437537792
           }
         },
         {
@@ -1615,7 +1615,7 @@
             "revenueGrowthPct": 39.2,
             "operatingMarginPct": 4.9,
             "ruleOf40": 44.1,
-            "marketCap": 301109968896
+            "marketCap": 331651153920
           }
         }
       ]
@@ -1629,11 +1629,11 @@
           "name": "HubSpot",
           "currency": "USD",
           "baseline": 382.23,
-          "last": 199.1,
+          "last": 198.99,
           "lastDate": "2026-11-30",
-          "ytdPct": -47.91,
-          "fromHighPct": -50.0,
-          "fromLowPct": 16.93,
+          "ytdPct": -47.94,
+          "fromHighPct": -50.03,
+          "fromLowPct": 16.86,
           "sparkline": [
             382.23,
             375.96,
@@ -1674,13 +1674,13 @@
             226.17,
             202.88,
             191.99,
-            199.1
+            198.99
           ],
           "fundamentals": {
             "revenueGrowthPct": 17.1,
             "operatingMarginPct": 5.5,
             "ruleOf40": 22.6,
-            "marketCap": 10131123200
+            "marketCap": 9717967872
           }
         },
         {
@@ -1739,7 +1739,7 @@
             "revenueGrowthPct": 19.2,
             "operatingMarginPct": 5.8,
             "ruleOf40": 25.0,
-            "marketCap": 3243270656
+            "marketCap": 3244961536
           }
         },
         {
@@ -1747,11 +1747,11 @@
           "name": "UiPath",
           "currency": "USD",
           "baseline": 15.88,
-          "last": 12.07,
+          "last": 12.09,
           "lastDate": "2026-11-30",
-          "ytdPct": -23.96,
-          "fromHighPct": -35.32,
-          "fromLowPct": 28.73,
+          "ytdPct": -23.87,
+          "fromHighPct": -35.24,
+          "fromLowPct": 28.89,
           "sparkline": [
             15.88,
             17.24,
@@ -1792,13 +1792,13 @@
             13.13,
             13.14,
             11.23,
-            12.075
+            12.09
           ],
           "fundamentals": {
             "revenueGrowthPct": 13.4,
             "operatingMarginPct": 9.4,
             "ruleOf40": 22.8,
-            "marketCap": 6592615936
+            "marketCap": 6300769280
           }
         },
         {
@@ -1857,7 +1857,7 @@
             "revenueGrowthPct": 30.5,
             "operatingMarginPct": -0.5,
             "ruleOf40": 30.0,
-            "marketCap": 25787697152
+            "marketCap": 26413621248
           }
         },
         {
@@ -1865,11 +1865,11 @@
           "name": "Dassault Syst\u00e8mes",
           "currency": "EUR",
           "baseline": 23.09,
-          "last": 22.27,
-          "lastDate": "2026-11-30",
-          "ytdPct": -3.55,
-          "fromHighPct": -14.97,
-          "fromLowPct": 41.41,
+          "last": 22.65,
+          "lastDate": "2026-11-27",
+          "ytdPct": -1.9,
+          "fromHighPct": -13.52,
+          "fromLowPct": 43.83,
           "sparkline": [
             23.0892,
             24.4114,
@@ -1881,16 +1881,16 @@
             18.0915,
             17.7955,
             17.4649,
-            16.3845,
-            17.4057,
-            18.3628,
-            19.3348,
-            19.3397,
-            18.8217,
-            19.7196,
-            18.805,
-            19.895,
-            17.365,
+            16.72,
+            17.1689,
+            17.8201,
+            19.0091,
+            19.0289,
+            19.0091,
+            19.9712,
+            18.65,
+            19.715,
+            17.38,
             17.43,
             18.385,
             18.21,
@@ -1901,22 +1901,22 @@
             22.23,
             23.09,
             20.56,
-            21.01,
-            21.21,
-            20.57,
-            21.75,
-            23.29,
-            24.69,
-            25.84,
-            25.7,
-            22.25,
-            22.27
+            21.25,
+            20.98,
+            20.49,
+            21.59,
+            23.1,
+            24.55,
+            24.98,
+            25.34,
+            23.09,
+            22.65
           ],
           "fundamentals": {
             "revenueGrowthPct": 6.3,
             "operatingMarginPct": 25.5,
             "ruleOf40": 31.8,
-            "marketCap": 29767704576
+            "marketCap": 29268291584
           }
         },
         {
@@ -1924,11 +1924,11 @@
           "name": "Toast",
           "currency": "USD",
           "baseline": 34.02,
-          "last": 34.24,
+          "last": 34.26,
           "lastDate": "2026-11-30",
-          "ytdPct": 0.66,
-          "fromHighPct": -7.37,
-          "fromLowPct": 53.36,
+          "ytdPct": 0.71,
+          "fromHighPct": -7.33,
+          "fromLowPct": 53.43,
           "sparkline": [
             34.02,
             36.2,
@@ -1969,13 +1969,13 @@
             33.53,
             34.1,
             31.85,
-            34.245
+            34.26
           ],
           "fundamentals": {
             "revenueGrowthPct": 21.3,
             "operatingMarginPct": 7.3,
             "ruleOf40": 28.6,
-            "marketCap": 20143269888
+            "marketCap": 19905058816
           }
         },
         {
@@ -2034,7 +2034,7 @@
             "revenueGrowthPct": 18.7,
             "operatingMarginPct": -1.2,
             "ruleOf40": 17.5,
-            "marketCap": 11291715584
+            "marketCap": 11288722432
           }
         },
         {
@@ -2042,11 +2042,11 @@
           "name": "Elastic",
           "currency": "USD",
           "baseline": 72.56,
-          "last": 84.93,
+          "last": 84.97,
           "lastDate": "2026-11-30",
-          "ytdPct": 17.05,
-          "fromHighPct": -20.31,
-          "fromLowPct": 96.14,
+          "ytdPct": 17.1,
+          "fromHighPct": -20.28,
+          "fromLowPct": 96.24,
           "sparkline": [
             72.56,
             76.69,
@@ -2087,13 +2087,13 @@
             90.47,
             87.31,
             76.33,
-            84.93
+            84.97
           ],
           "fundamentals": {
             "revenueGrowthPct": 17.1,
             "operatingMarginPct": 0.4,
             "ruleOf40": 17.5,
-            "marketCap": 8908337152
+            "marketCap": 8981269504
           }
         },
         {
@@ -2152,7 +2152,7 @@
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": -3.1,
             "ruleOf40": 17.4,
-            "marketCap": 39307116544
+            "marketCap": 42748887040
           }
         },
         {
@@ -2211,7 +2211,7 @@
             "revenueGrowthPct": 29.9,
             "operatingMarginPct": 1.0,
             "ruleOf40": 30.9,
-            "marketCap": 23494479872
+            "marketCap": 23705296896
           }
         },
         {
@@ -2219,11 +2219,11 @@
           "name": "BILL Holdings",
           "currency": "USD",
           "baseline": 50.56,
-          "last": 62.03,
+          "last": 62.05,
           "lastDate": "2026-11-30",
-          "ytdPct": 22.69,
-          "fromHighPct": -6.03,
-          "fromLowPct": 94.09,
+          "ytdPct": 22.73,
+          "fromHighPct": -6.0,
+          "fromLowPct": 94.15,
           "sparkline": [
             50.56,
             53.7,
@@ -2264,13 +2264,13 @@
             49.82,
             54.43,
             64.08,
-            62.03
+            62.05
           ],
           "fundamentals": {
             "revenueGrowthPct": 12.5,
             "operatingMarginPct": 6.2,
             "ruleOf40": 18.7,
-            "marketCap": 5311725056
+            "marketCap": 5339260416
           }
         },
         {
@@ -2329,7 +2329,7 @@
             "revenueGrowthPct": 21.3,
             "operatingMarginPct": -6.1,
             "ruleOf40": 15.2,
-            "marketCap": 7592645632
+            "marketCap": 7700945920
           }
         },
         {
@@ -2388,7 +2388,7 @@
             "revenueGrowthPct": 0.5,
             "operatingMarginPct": 26.6,
             "ruleOf40": 27.1,
-            "marketCap": 7995882496
+            "marketCap": 7724616704
           }
         },
         {
@@ -2396,11 +2396,11 @@
           "name": "Snowflake",
           "currency": "USD",
           "baseline": 216.71,
-          "last": 291.26,
+          "last": 291.21,
           "lastDate": "2026-11-30",
-          "ytdPct": 34.4,
-          "fromHighPct": -21.04,
-          "fromLowPct": 140.49,
+          "ytdPct": 34.38,
+          "fromHighPct": -21.06,
+          "fromLowPct": 140.45,
           "sparkline": [
             216.71,
             220.28,
@@ -2441,13 +2441,13 @@
             295.04,
             301.22,
             268.59,
-            291.26
+            291.21
           ],
           "fundamentals": {
             "revenueGrowthPct": 35.1,
             "operatingMarginPct": -22.4,
             "ruleOf40": 12.7,
-            "marketCap": 97475117056
+            "marketCap": 102738886656
           }
         },
         {
@@ -2455,11 +2455,11 @@
           "name": "Twilio",
           "currency": "USD",
           "baseline": 138.36,
-          "last": 187.4,
+          "last": 187.48,
           "lastDate": "2026-11-30",
-          "ytdPct": 35.44,
-          "fromHighPct": -37.8,
-          "fromLowPct": 72.73,
+          "ytdPct": 35.5,
+          "fromHighPct": -37.77,
+          "fromLowPct": 72.81,
           "sparkline": [
             138.36,
             132.01,
@@ -2500,13 +2500,13 @@
             213.77,
             219.48,
             178.78,
-            187.4
+            187.48
           ],
           "fundamentals": {
             "revenueGrowthPct": 19.9,
             "operatingMarginPct": 7.7,
             "ruleOf40": 27.6,
-            "marketCap": 28720183296
+            "marketCap": 29009534976
           }
         },
         {
@@ -2565,7 +2565,7 @@
             "revenueGrowthPct": 9.2,
             "operatingMarginPct": 10.2,
             "ruleOf40": 19.4,
-            "marketCap": 6418251776
+            "marketCap": 6058785792
           }
         },
         {
@@ -2573,11 +2573,11 @@
           "name": "DigitalOcean",
           "currency": "USD",
           "baseline": 48.97,
-          "last": 77.0,
+          "last": 76.93,
           "lastDate": "2026-11-30",
-          "ytdPct": 57.23,
-          "fromHighPct": -57.53,
-          "fromLowPct": 57.23,
+          "ytdPct": 57.1,
+          "fromHighPct": -57.57,
+          "fromLowPct": 57.1,
           "sparkline": [
             48.97,
             55.33,
@@ -2618,13 +2618,13 @@
             90.5,
             87.15,
             77.09,
-            76.995
+            76.93
           ],
           "fundamentals": {
             "revenueGrowthPct": 39.9,
             "operatingMarginPct": 12.5,
             "ruleOf40": 52.4,
-            "marketCap": 8670406656
+            "marketCap": 9077494784
           }
         },
         {
@@ -2683,7 +2683,7 @@
             "revenueGrowthPct": 30.9,
             "operatingMarginPct": -6.8,
             "ruleOf40": 24.1,
-            "marketCap": 13897902080
+            "marketCap": 14566502400
           }
         },
         {
@@ -2742,7 +2742,7 @@
             "revenueGrowthPct": 10.6,
             "operatingMarginPct": 7.7,
             "ruleOf40": 18.3,
-            "marketCap": 36268351488
+            "marketCap": 37796282368
           }
         }
       ]
@@ -2807,7 +2807,7 @@
             "revenueGrowthPct": 1.4,
             "operatingMarginPct": 22.3,
             "ruleOf40": 23.7,
-            "marketCap": 52938420224
+            "marketCap": 52452372480
           }
         },
         {
@@ -2815,58 +2815,58 @@
           "name": "Infosys (NSE)",
           "currency": "INR",
           "baseline": 1559.55,
-          "last": 1151.3,
-          "lastDate": "2026-11-27",
-          "ytdPct": -26.18,
-          "fromHighPct": -28.8,
-          "fromLowPct": 19.52,
+          "last": 1159.7,
+          "lastDate": "2026-12-01",
+          "ytdPct": -25.64,
+          "fromHighPct": -28.28,
+          "fromLowPct": 20.4,
           "sparkline": [
             1559.5537,
             1544.5303,
             1616.9677,
             1610.1736,
             1469.6052,
-            1408.4595,
+            1326.2618,
             1311.4298,
             1244.0641,
             1239.7581,
-            1179.7606,
+            1212.4865,
             1223.9692,
             1281.6703,
-            1249.04,
-            1187.1287,
+            1262.3408,
+            1104.8353,
             1118.0406,
-            1126.2699,
-            1145.3123,
-            1109.907,
-            1149.5226,
-            1091.3988,
-            1041.5409,
-            963.2347,
-            1045.3536,
-            1058.1603,
+            1091.1519,
+            1142.25,
+            1110.8638,
+            1145.8864,
+            1109.4845,
+            1006.2494,
             1017.5896,
-            1104.792,
-            1156.5073,
-            1090.0302,
-            1118.3807,
-            1114.4703,
-            1013.2881,
-            1027.8545,
-            980.7339,
-            969.7847,
-            1085.1421,
-            1127.9613,
-            1135.0,
-            1155.0,
-            1108.8,
-            1151.3
+            1027.2679,
+            1071.9445,
+            1055.0319,
+            1141.3545,
+            1164.0348,
+            1094.7227,
+            1085.9243,
+            1104.6942,
+            1014.4612,
+            1006.3472,
+            971.8376,
+            1000.4815,
+            1135.1954,
+            1136.9552,
+            1128.2,
+            1141.5,
+            1098.0,
+            1159.7
           ],
           "fundamentals": {
             "revenueGrowthPct": 1.4,
             "operatingMarginPct": 22.3,
             "ruleOf40": 23.7,
-            "marketCap": 4774989135872
+            "marketCap": 4698436796416
           }
         },
         {
@@ -2874,11 +2874,11 @@
           "name": "Wipro (ADR)",
           "currency": "USD",
           "baseline": 2.89,
-          "last": 2.19,
+          "last": 2.2,
           "lastDate": "2026-11-30",
-          "ytdPct": -24.14,
-          "fromHighPct": -26.9,
-          "fromLowPct": 36.03,
+          "ytdPct": -23.8,
+          "fromHighPct": -26.57,
+          "fromLowPct": 36.65,
           "sparkline": [
             2.8872,
             2.8773,
@@ -2919,13 +2919,13 @@
             2.15,
             2.16,
             2.02,
-            2.1901
+            2.2
           ],
           "fundamentals": {
             "revenueGrowthPct": 9.1,
             "operatingMarginPct": 16.0,
             "ruleOf40": 25.1,
-            "marketCap": 21866076160
+            "marketCap": 21767135232
           }
         },
         {
@@ -2984,7 +2984,7 @@
             "revenueGrowthPct": 4.6,
             "operatingMarginPct": 16.3,
             "ruleOf40": 20.9,
-            "marketCap": 28350668800
+            "marketCap": 28337258496
           }
         },
         {
@@ -2992,11 +2992,11 @@
           "name": "EPAM Systems",
           "currency": "USD",
           "baseline": 200.46,
-          "last": 164.1,
+          "last": 164.06,
           "lastDate": "2026-11-30",
-          "ytdPct": -18.14,
-          "fromHighPct": -25.88,
-          "fromLowPct": 115.81,
+          "ytdPct": -18.16,
+          "fromHighPct": -25.9,
+          "fromLowPct": 115.75,
           "sparkline": [
             200.46,
             211.82,
@@ -3037,13 +3037,13 @@
             138.17,
             162.82,
             150.44,
-            164.1
+            164.06
           ],
           "fundamentals": {
             "revenueGrowthPct": 2.3,
             "operatingMarginPct": 11.4,
             "ruleOf40": 13.7,
-            "marketCap": 8359153152
+            "marketCap": 8370888192
           }
         },
         {
@@ -3051,58 +3051,58 @@
           "name": "Tata Consultancy Services",
           "currency": "INR",
           "baseline": 3093.87,
-          "last": 2572.5,
-          "lastDate": "2026-11-27",
-          "ytdPct": -16.85,
-          "fromHighPct": -18.57,
-          "fromLowPct": 31.16,
+          "last": 2576.6,
+          "lastDate": "2026-12-01",
+          "ytdPct": -16.72,
+          "fromHighPct": -18.44,
+          "fromLowPct": 31.37,
           "sparkline": [
             3093.8716,
             3075.0828,
             3129.9106,
             3082.377,
             2927.2822,
-            2840.1204,
+            2684.2449,
             2613.7734,
-            2574.2432,
+            2574.2434,
             2452.9202,
-            2334.427,
+            2382.3513,
             2320.4695,
             2478.9807,
-            2493.719,
-            2461.4116,
+            2515.1921,
+            2339.5024,
             2373.0789,
-            2335.5984,
-            2271.374,
-            2259.7314,
-            2216.9939,
-            2138.2466,
-            2105.0066,
-            1961.3621,
-            2035.4597,
-            2189.3613,
-            2242.3794,
-            2353.0908,
-            2412.873,
-            2267.9436,
-            2284.0579,
-            2335.584,
-            2192.4448,
+            2245.2158,
+            2271.6667,
+            2234.7021,
+            2175.345,
+            2138.8403,
+            2037.5372,
+            2045.9464,
+            2027.5454,
+            2257.0017,
+            2283.4612,
+            2446.9917,
+            2432.7673,
+            2276.896,
+            2236.5105,
+            2291.8167,
+            2189.1624,
             2093.8689,
-            2059.7502,
-            2069.2996,
-            2350.0,
-            2530.0,
-            2501.7,
-            2472.1001,
-            2379.5,
-            2572.5
+            2039.7566,
+            2144.5991,
+            2465.0,
+            2496.8999,
+            2436.0,
+            2407.5,
+            2376.2,
+            2576.6001
           ],
           "fundamentals": {
             "revenueGrowthPct": 11.2,
             "operatingMarginPct": 24.6,
             "ruleOf40": 35.8,
-            "marketCap": 9385318285312
+            "marketCap": 9322002120704
           }
         },
         {
@@ -3110,22 +3110,22 @@
           "name": "IBM",
           "currency": "USD",
           "baseline": 283.72,
-          "last": 245.16,
+          "last": 245.24,
           "lastDate": "2026-11-30",
-          "ytdPct": -13.59,
-          "fromHighPct": -24.48,
-          "fromLowPct": 20.83,
+          "ytdPct": -13.56,
+          "fromHighPct": -24.46,
+          "fromLowPct": 20.87,
           "sparkline": [
             283.7187,
             303.8467,
-            289.5975,
+            289.5974,
             300.9851,
             282.1517,
-            256.8321,
+            256.832,
             224.4711,
-            244.7725,
+            244.7726,
             242.4429,
-            236.6579,
+            236.6578,
             231.3427,
             239.8881,
             239.6238,
@@ -3155,13 +3155,13 @@
             248.323,
             248.22,
             223.88,
-            245.16
+            245.24
           ],
           "fundamentals": {
             "revenueGrowthPct": 4.7,
             "operatingMarginPct": 18.4,
             "ruleOf40": 23.1,
-            "marketCap": 234465574912
+            "marketCap": 231781433344
           }
         },
         {
@@ -3169,11 +3169,11 @@
           "name": "Capgemini",
           "currency": "EUR",
           "baseline": 136.36,
-          "last": 119.5,
-          "lastDate": "2026-11-30",
-          "ytdPct": -12.37,
-          "fromHighPct": -18.23,
-          "fromLowPct": 38.86,
+          "last": 121.75,
+          "lastDate": "2026-11-27",
+          "ytdPct": -10.72,
+          "fromHighPct": -16.69,
+          "fromLowPct": 41.47,
           "sparkline": [
             136.3637,
             139.9483,
@@ -3186,15 +3186,15 @@
             104.1499,
             97.9493,
             93.202,
-            99.9839,
-            105.5547,
-            96.0116,
-            102.1637,
-            93.7252,
-            99.2572,
-            98.7728,
-            102.4,
-            97.6,
+            98.5791,
+            102.9873,
+            97.5133,
+            102.7935,
+            96.1085,
+            98.7244,
+            98.0946,
+            101.8,
+            96.46,
             88.66,
             90.72,
             89.0,
@@ -3205,22 +3205,22 @@
             109.55,
             109.45,
             105.1,
-            108.7,
-            106.1,
-            112.1,
-            115.05,
-            123.15,
-            122.8,
-            129.5,
-            126.55,
-            117.7,
-            119.5
+            109.7,
+            106.3,
+            104.4,
+            110.85,
+            121.35,
+            124.15,
+            125.2,
+            123.95,
+            116.05,
+            121.75
           ],
           "fundamentals": {
             "revenueGrowthPct": 8.8,
             "operatingMarginPct": 11.2,
             "ruleOf40": 20.0,
-            "marketCap": 19882043392
+            "marketCap": 19514613760
           }
         },
         {
@@ -3228,17 +3228,17 @@
           "name": "Accenture",
           "currency": "USD",
           "baseline": 252.67,
-          "last": 238.33,
+          "last": 238.35,
           "lastDate": "2026-11-30",
-          "ytdPct": -5.68,
+          "ytdPct": -5.67,
           "fromHighPct": -15.02,
-          "fromLowPct": 95.38,
+          "fromLowPct": 95.4,
           "sparkline": [
             252.6745,
-            273.0964,
+            273.0965,
             272.8632,
             253.909,
-            227.0426,
+            227.0425,
             217.9542,
             191.2239,
             204.1225,
@@ -3273,13 +3273,13 @@
             254.56,
             253.66,
             218.58,
-            238.33
+            238.35
           ],
           "fundamentals": {
             "revenueGrowthPct": 6.2,
             "operatingMarginPct": 16.4,
             "ruleOf40": 22.6,
-            "marketCap": 142863941632
+            "marketCap": 140802277376
           }
         },
         {
@@ -3338,7 +3338,7 @@
             "revenueGrowthPct": 7.3,
             "operatingMarginPct": 14.9,
             "ruleOf40": 22.2,
-            "marketCap": 7535248384
+            "marketCap": 7565349376
           }
         },
         {
@@ -3348,9 +3348,9 @@
           "baseline": 14.08,
           "last": 14.99,
           "lastDate": "2026-11-30",
-          "ytdPct": 6.5,
-          "fromHighPct": -8.01,
-          "fromLowPct": 82.42,
+          "ytdPct": 6.46,
+          "fromHighPct": -8.04,
+          "fromLowPct": 82.36,
           "sparkline": [
             14.08,
             15.17,
@@ -3391,13 +3391,13 @@
             13.78,
             15.27,
             13.33,
-            14.995
+            14.99
           ],
           "fundamentals": {
             "revenueGrowthPct": -4.0,
             "operatingMarginPct": 2.6,
             "ruleOf40": -1.4,
-            "marketCap": 2367818240
+            "marketCap": 2330505216
           }
         }
       ]
@@ -3567,16 +3567,16 @@
       "spxYtd": -0.33
     },
     {
-      "date": "2026-02-18",
-      "medianYtd": -18.49,
+      "date": "2026-02-19",
+      "medianYtd": -19.63,
       "pctUp": 5.3,
       "buckets": {
-        "sp500_software": -18.49,
-        "big_saas_outside": -20.05,
-        "gsi": -15.71
+        "sp500_software": -19.64,
+        "big_saas_outside": -19.8,
+        "gsi": -17.31
       },
-      "igvYtd": -20.09,
-      "spxYtd": 0.33
+      "igvYtd": -20.31,
+      "spxYtd": 0.05
     },
     {
       "date": "2026-02-23",
@@ -3603,16 +3603,16 @@
       "spxYtd": 0.73
     },
     {
-      "date": "2026-03-02",
-      "medianYtd": -18.63,
+      "date": "2026-03-03",
+      "medianYtd": -17.55,
       "pctUp": 5.3,
       "buckets": {
-        "sp500_software": -15.81,
-        "big_saas_outside": -20.43,
-        "gsi": -20.92
+        "sp500_software": -13.7,
+        "big_saas_outside": -21.65,
+        "gsi": -20.44
       },
-      "igvYtd": -19.34,
-      "spxYtd": 0.34
+      "igvYtd": -18.03,
+      "spxYtd": -0.61
     },
     {
       "date": "2026-03-05",
@@ -3639,16 +3639,16 @@
       "spxYtd": -1.12
     },
     {
-      "date": "2026-03-12",
-      "medianYtd": -19.02,
+      "date": "2026-03-13",
+      "medianYtd": -19.74,
       "pctUp": 7.0,
       "buckets": {
-        "sp500_software": -14.84,
-        "big_saas_outside": -21.58,
-        "gsi": -22.95
+        "sp500_software": -16.17,
+        "big_saas_outside": -20.96,
+        "gsi": -23.41
       },
-      "igvYtd": -17.18,
-      "spxYtd": -2.71
+      "igvYtd": -17.96,
+      "spxYtd": -3.3
     },
     {
       "date": "2026-03-17",
@@ -3675,16 +3675,16 @@
       "spxYtd": -5.13
     },
     {
-      "date": "2026-03-24",
-      "medianYtd": -22.38,
+      "date": "2026-03-25",
+      "medianYtd": -21.52,
       "pctUp": 8.8,
       "buckets": {
-        "sp500_software": -20.39,
-        "big_saas_outside": -25.55,
-        "gsi": -25.51
+        "sp500_software": -20.21,
+        "big_saas_outside": -24.51,
+        "gsi": -26.03
       },
-      "igvYtd": -21.24,
-      "spxYtd": -4.4
+      "igvYtd": -21.65,
+      "spxYtd": -3.89
     },
     {
       "date": "2026-03-27",
@@ -3711,16 +3711,16 @@
       "spxYtd": -4.13
     },
     {
-      "date": "2026-04-06",
-      "medianYtd": -20.98,
+      "date": "2026-04-07",
+      "medianYtd": -21.1,
       "pctUp": 8.8,
       "buckets": {
-        "sp500_software": -17.35,
-        "big_saas_outside": -23.87,
-        "gsi": -22.9
+        "sp500_software": -18.27,
+        "big_saas_outside": -24.29,
+        "gsi": -22.95
       },
-      "igvYtd": -21.59,
-      "spxYtd": -3.6
+      "igvYtd": -21.56,
+      "spxYtd": -3.52
     },
     {
       "date": "2026-04-09",
@@ -3747,16 +3747,16 @@
       "spxYtd": 1.59
     },
     {
-      "date": "2026-04-16",
-      "medianYtd": -20.47,
-      "pctUp": 8.8,
+      "date": "2026-04-17",
+      "medianYtd": -19.16,
+      "pctUp": 12.3,
       "buckets": {
-        "sp500_software": -16.51,
-        "big_saas_outside": -24.43,
-        "gsi": -20.77
+        "sp500_software": -16.38,
+        "big_saas_outside": -23.24,
+        "gsi": -20.33
       },
-      "igvYtd": -17.79,
-      "spxYtd": 2.67
+      "igvYtd": -17.09,
+      "spxYtd": 3.9
     },
     {
       "date": "2026-04-21",
@@ -3783,16 +3783,16 @@
       "spxYtd": 4.47
     },
     {
-      "date": "2026-04-28",
-      "medianYtd": -22.87,
+      "date": "2026-04-29",
+      "medianYtd": -21.93,
       "pctUp": 17.5,
       "buckets": {
-        "sp500_software": -18.09,
-        "big_saas_outside": -23.62,
-        "gsi": -29.46
+        "sp500_software": -17.81,
+        "big_saas_outside": -22.33,
+        "gsi": -28.37
       },
-      "igvYtd": -17.17,
-      "spxYtd": 4.09
+      "igvYtd": -17.66,
+      "spxYtd": 4.05
     },
     {
       "date": "2026-05-01",
@@ -3819,16 +3819,16 @@
       "spxYtd": 7.39
     },
     {
-      "date": "2026-05-08",
-      "medianYtd": -23.93,
-      "pctUp": 26.3,
+      "date": "2026-05-11",
+      "medianYtd": -24.51,
+      "pctUp": 19.3,
       "buckets": {
-        "sp500_software": -13.79,
-        "big_saas_outside": -23.93,
-        "gsi": -29.31
+        "sp500_software": -14.22,
+        "big_saas_outside": -26.27,
+        "gsi": -32.23
       },
-      "igvYtd": -11.18,
-      "spxYtd": 7.88
+      "igvYtd": -11.63,
+      "spxYtd": 8.08
     },
     {
       "date": "2026-05-13",
@@ -3843,28 +3843,28 @@
       "spxYtd": 8.54
     },
     {
-      "date": "2026-05-15",
-      "medianYtd": -25.96,
-      "pctUp": 21.1,
-      "buckets": {
-        "sp500_software": -16.57,
-        "big_saas_outside": -21.89,
-        "gsi": -34.51
-      },
-      "igvYtd": -10.56,
-      "spxYtd": 8.02
-    },
-    {
-      "date": "2026-05-20",
-      "medianYtd": -23.81,
+      "date": "2026-05-18",
+      "medianYtd": -23.63,
       "pctUp": 24.6,
       "buckets": {
-        "sp500_software": -13.02,
-        "big_saas_outside": -20.91,
-        "gsi": -29.69
+        "sp500_software": -15.08,
+        "big_saas_outside": -20.8,
+        "gsi": -31.12
       },
-      "igvYtd": -9.06,
-      "spxYtd": 8.38
+      "igvYtd": -9.5,
+      "spxYtd": 7.94
+    },
+    {
+      "date": "2026-05-21",
+      "medianYtd": -25.23,
+      "pctUp": 24.6,
+      "buckets": {
+        "sp500_software": -14.26,
+        "big_saas_outside": -22.47,
+        "gsi": -30.36
+      },
+      "igvYtd": -9.88,
+      "spxYtd": 8.56
     },
     {
       "date": "2026-05-25",
@@ -3879,28 +3879,28 @@
       "spxYtd": 8.97
     },
     {
-      "date": "2026-05-27",
-      "medianYtd": -26.32,
-      "pctUp": 22.8,
+      "date": "2026-05-28",
+      "medianYtd": -20.6,
+      "pctUp": 26.3,
       "buckets": {
-        "sp500_software": -16.37,
-        "big_saas_outside": -25.72,
-        "gsi": -30.87
+        "sp500_software": -14.61,
+        "big_saas_outside": -19.23,
+        "gsi": -29.04
       },
-      "igvYtd": -9.33,
-      "spxYtd": 9.65
+      "igvYtd": -6.76,
+      "spxYtd": 10.28
     },
     {
-      "date": "2026-06-01",
-      "medianYtd": -13.45,
-      "pctUp": 35.1,
+      "date": "2026-06-02",
+      "medianYtd": -16.32,
+      "pctUp": 33.3,
       "buckets": {
-        "sp500_software": -4.3,
-        "big_saas_outside": -6.2,
-        "gsi": -26.12
+        "sp500_software": -9.35,
+        "big_saas_outside": -6.85,
+        "gsi": -27.68
       },
-      "igvYtd": 4.95,
-      "spxYtd": 10.81
+      "igvYtd": 2.06,
+      "spxYtd": 10.95
     },
     {
       "date": "2026-06-04",
@@ -3915,28 +3915,28 @@
       "spxYtd": 10.58
     },
     {
-      "date": "2026-06-08",
-      "medianYtd": -21.52,
-      "pctUp": 29.8,
+      "date": "2026-06-09",
+      "medianYtd": -21.85,
+      "pctUp": 26.3,
       "buckets": {
-        "sp500_software": -18.7,
-        "big_saas_outside": -13.83,
-        "gsi": -31.21
+        "sp500_software": -19.48,
+        "big_saas_outside": -14.86,
+        "gsi": -31.22
       },
-      "igvYtd": -6.79,
-      "spxYtd": 7.98
+      "igvYtd": -9.42,
+      "spxYtd": 7.7
     },
     {
-      "date": "2026-06-11",
-      "medianYtd": -26.37,
+      "date": "2026-06-12",
+      "medianYtd": -25.46,
       "pctUp": 24.6,
       "buckets": {
-        "sp500_software": -21.91,
-        "big_saas_outside": -17.01,
-        "gsi": -31.71
+        "sp500_software": -22.72,
+        "big_saas_outside": -16.83,
+        "gsi": -30.89
       },
-      "igvYtd": -11.4,
-      "spxYtd": 7.81
+      "igvYtd": -11.62,
+      "spxYtd": 8.35
     },
     {
       "date": "2026-06-16",
@@ -3951,7 +3951,7 @@
       "spxYtd": 9.52
     },
     {
-      "date": "2026-06-18",
+      "date": "2026-06-19",
       "medianYtd": -26.59,
       "pctUp": 22.8,
       "buckets": {
@@ -3987,16 +3987,16 @@
       "spxYtd": 7.23
     },
     {
-      "date": "2026-06-30",
-      "medianYtd": -24.66,
-      "pctUp": 24.6,
+      "date": "2026-07-01",
+      "medianYtd": -25.1,
+      "pctUp": 28.1,
       "buckets": {
-        "sp500_software": -24.66,
-        "big_saas_outside": -15.95,
-        "gsi": -37.29
+        "sp500_software": -25.1,
+        "big_saas_outside": -12.85,
+        "gsi": -37.78
       },
-      "igvYtd": -11.7,
-      "spxYtd": 9.34
+      "igvYtd": -9.03,
+      "spxYtd": 9.11
     },
     {
       "date": "2026-07-03",
@@ -4023,16 +4023,16 @@
       "spxYtd": 9.1
     },
     {
-      "date": "2026-07-10",
-      "medianYtd": -23.88,
-      "pctUp": 28.1,
+      "date": "2026-07-13",
+      "medianYtd": -22.21,
+      "pctUp": 31.6,
       "buckets": {
-        "sp500_software": -23.88,
-        "big_saas_outside": -13.82,
-        "gsi": -35.34
+        "sp500_software": -22.21,
+        "big_saas_outside": -11.93,
+        "gsi": -32.9
       },
-      "igvYtd": -9.93,
-      "spxYtd": 10.45
+      "igvYtd": -9.65,
+      "spxYtd": 9.58
     },
     {
       "date": "2026-07-15",
@@ -4059,16 +4059,16 @@
       "spxYtd": 8.53
     },
     {
-      "date": "2026-07-22",
-      "medianYtd": -25.79,
+      "date": "2026-07-23",
+      "medianYtd": -26.6,
       "pctUp": 24.6,
       "buckets": {
-        "sp500_software": -25.67,
-        "big_saas_outside": -14.14,
-        "gsi": -35.07
+        "sp500_software": -26.5,
+        "big_saas_outside": -16.52,
+        "gsi": -36.89
       },
-      "igvYtd": -13.24,
-      "spxYtd": 9.34
+      "igvYtd": -15.11,
+      "spxYtd": 8.02
     },
     {
       "date": "2026-07-27",
@@ -4083,28 +4083,28 @@
       "spxYtd": 8.09
     },
     {
-      "date": "2026-07-29",
-      "medianYtd": -18.36,
+      "date": "2026-07-30",
+      "medianYtd": -20.17,
       "pctUp": 31.6,
       "buckets": {
-        "sp500_software": -17.06,
-        "big_saas_outside": -5.94,
-        "gsi": -27.56
+        "sp500_software": -19.87,
+        "big_saas_outside": -6.8,
+        "gsi": -27.59
       },
-      "igvYtd": -9.97,
-      "spxYtd": 6.67
+      "igvYtd": -9.06,
+      "spxYtd": 8.44
     },
     {
-      "date": "2026-08-03",
-      "medianYtd": -18.14,
-      "pctUp": 33.3,
+      "date": "2026-08-04",
+      "medianYtd": -15.94,
+      "pctUp": 35.1,
       "buckets": {
-        "sp500_software": -18.14,
-        "big_saas_outside": -3.62,
-        "gsi": -26.03
+        "sp500_software": -15.94,
+        "big_saas_outside": -0.62,
+        "gsi": -26.82
       },
-      "igvYtd": -5.05,
-      "spxYtd": 10.82
+      "igvYtd": -0.59,
+      "spxYtd": 12.8
     },
     {
       "date": "2026-08-06",
@@ -4119,28 +4119,28 @@
       "spxYtd": 12.42
     },
     {
-      "date": "2026-08-10",
-      "medianYtd": -6.58,
+      "date": "2026-08-11",
+      "medianYtd": -7.6,
       "pctUp": 42.1,
       "buckets": {
-        "sp500_software": -6.58,
-        "big_saas_outside": 5.18,
-        "gsi": -25.84
+        "sp500_software": -7.6,
+        "big_saas_outside": 9.89,
+        "gsi": -25.36
       },
-      "igvYtd": 2.35,
-      "spxYtd": 13.04
+      "igvYtd": 1.29,
+      "spxYtd": 12.68
     },
     {
-      "date": "2026-08-13",
-      "medianYtd": -8.06,
-      "pctUp": 49.1,
+      "date": "2026-08-14",
+      "medianYtd": -6.1,
+      "pctUp": 45.6,
       "buckets": {
-        "sp500_software": 0.32,
-        "big_saas_outside": 18.18,
-        "gsi": -26.17
+        "sp500_software": -3.45,
+        "big_saas_outside": 15.18,
+        "gsi": -26.71
       },
-      "igvYtd": 3.59,
-      "spxYtd": 13.71
+      "igvYtd": 1.44,
+      "spxYtd": 13.52
     },
     {
       "date": "2026-08-18",
@@ -4155,28 +4155,28 @@
       "spxYtd": 12.15
     },
     {
-      "date": "2026-08-20",
-      "medianYtd": -5.07,
+      "date": "2026-08-21",
+      "medianYtd": -4.76,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": -4.12,
-        "big_saas_outside": 14.12,
-        "gsi": -26.12
+        "sp500_software": -2.81,
+        "big_saas_outside": 14.15,
+        "gsi": -25.99
       },
-      "igvYtd": -0.67,
-      "spxYtd": 11.41
+      "igvYtd": 0.75,
+      "spxYtd": 11.9
     },
     {
-      "date": "2026-08-25",
-      "medianYtd": -5.53,
+      "date": "2026-08-26",
+      "medianYtd": -4.85,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": -4.39,
-        "big_saas_outside": 10.8,
-        "gsi": -26.17
+        "sp500_software": -4.41,
+        "big_saas_outside": 9.22,
+        "gsi": -27.02
       },
-      "igvYtd": -0.73,
-      "spxYtd": 11.94
+      "igvYtd": -0.21,
+      "spxYtd": 11.92
     },
     {
       "date": "2026-08-28",
@@ -4191,25 +4191,25 @@
       "spxYtd": 12.44
     },
     {
-      "date": "2026-09-01",
-      "medianYtd": -3.25,
-      "pctUp": 45.6,
+      "date": "2026-09-02",
+      "medianYtd": -3.83,
+      "pctUp": 43.9,
       "buckets": {
-        "sp500_software": 0.85,
-        "big_saas_outside": 15.15,
-        "gsi": -23.83
+        "sp500_software": -1.2,
+        "big_saas_outside": 13.29,
+        "gsi": -24.51
       },
-      "igvYtd": 3.49,
-      "spxYtd": 11.27
+      "igvYtd": 0.8,
+      "spxYtd": 11.78
     },
     {
-      "date": "2026-09-04",
+      "date": "2026-09-07",
       "medianYtd": -5.7,
       "pctUp": 40.4,
       "buckets": {
         "sp500_software": -4.2,
         "big_saas_outside": 18.51,
-        "gsi": -25.92
+        "gsi": -26.69
       },
       "igvYtd": 1.92,
       "spxYtd": 12.54
@@ -4227,28 +4227,28 @@
       "spxYtd": 11.34
     },
     {
-      "date": "2026-09-11",
-      "medianYtd": -10.12,
-      "pctUp": 36.8,
+      "date": "2026-09-14",
+      "medianYtd": -7.68,
+      "pctUp": 40.4,
       "buckets": {
-        "sp500_software": -6.78,
-        "big_saas_outside": 13.15,
-        "gsi": -27.8
+        "sp500_software": -3.46,
+        "big_saas_outside": 17.3,
+        "gsi": -23.44
       },
-      "igvYtd": -1.05,
-      "spxYtd": 11.64
+      "igvYtd": 3.94,
+      "spxYtd": 11.1
     },
     {
-      "date": "2026-09-16",
-      "medianYtd": -9.48,
+      "date": "2026-09-17",
+      "medianYtd": -9.91,
       "pctUp": 38.6,
       "buckets": {
-        "sp500_software": -5.17,
-        "big_saas_outside": 17.19,
-        "gsi": -25.54
+        "sp500_software": -3.59,
+        "big_saas_outside": 17.92,
+        "gsi": -25.29
       },
-      "igvYtd": 2.3,
-      "spxYtd": 10.11
+      "igvYtd": 3.1,
+      "spxYtd": 11.36
     },
     {
       "date": "2026-09-21",
@@ -4263,28 +4263,28 @@
       "spxYtd": 13.21
     },
     {
-      "date": "2026-09-23",
-      "medianYtd": -8.14,
+      "date": "2026-09-24",
+      "medianYtd": -10.16,
       "pctUp": 40.4,
       "buckets": {
-        "sp500_software": -4.52,
-        "big_saas_outside": 13.63,
-        "gsi": -27.95
+        "sp500_software": -6.56,
+        "big_saas_outside": 12.11,
+        "gsi": -30.35
       },
-      "igvYtd": 5.36,
-      "spxYtd": 12.36
+      "igvYtd": 4.43,
+      "spxYtd": 12.33
     },
     {
-      "date": "2026-09-28",
-      "medianYtd": -13.07,
+      "date": "2026-09-29",
+      "medianYtd": -13.6,
       "pctUp": 38.6,
       "buckets": {
-        "sp500_software": -9.78,
-        "big_saas_outside": 8.71,
-        "gsi": -31.5
+        "sp500_software": -10.55,
+        "big_saas_outside": 11.94,
+        "gsi": -30.46
       },
-      "igvYtd": 2.76,
-      "spxYtd": 12.03
+      "igvYtd": 2.55,
+      "spxYtd": 11.84
     },
     {
       "date": "2026-10-01",
@@ -4299,28 +4299,28 @@
       "spxYtd": 11.78
     },
     {
-      "date": "2026-10-05",
-      "medianYtd": -8.77,
+      "date": "2026-10-06",
+      "medianYtd": -9.74,
       "pctUp": 42.1,
       "buckets": {
-        "sp500_software": 1.68,
-        "big_saas_outside": 22.58,
-        "gsi": -27.14
+        "sp500_software": 5.15,
+        "big_saas_outside": 22.34,
+        "gsi": -28.33
       },
-      "igvYtd": 6.94,
-      "spxYtd": 13.35
+      "igvYtd": 8.34,
+      "spxYtd": 14.0
     },
     {
-      "date": "2026-10-08",
-      "medianYtd": -8.74,
-      "pctUp": 42.1,
+      "date": "2026-10-09",
+      "medianYtd": -7.97,
+      "pctUp": 43.9,
       "buckets": {
-        "sp500_software": 3.61,
-        "big_saas_outside": 21.52,
-        "gsi": -24.83
+        "sp500_software": 6.16,
+        "big_saas_outside": 22.49,
+        "gsi": -25.85
       },
-      "igvYtd": 6.81,
-      "spxYtd": 13.22
+      "igvYtd": 9.81,
+      "spxYtd": 13.9
     },
     {
       "date": "2026-10-13",
@@ -4335,159 +4335,159 @@
       "spxYtd": 13.81
     },
     {
-      "date": "2026-10-15",
-      "medianYtd": -2.56,
-      "pctUp": 43.9,
+      "date": "2026-10-16",
+      "medianYtd": -5.92,
+      "pctUp": 42.1,
       "buckets": {
-        "sp500_software": 0.76,
-        "big_saas_outside": 25.56,
-        "gsi": -18.05
+        "sp500_software": -3.72,
+        "big_saas_outside": 16.66,
+        "gsi": -18.74
       },
-      "igvYtd": 6.82,
-      "spxYtd": 12.91
+      "igvYtd": 1.7,
+      "spxYtd": 11.68
     },
     {
-      "date": "2026-10-20",
-      "medianYtd": -2.91,
-      "pctUp": 45.6,
+      "date": "2026-10-21",
+      "medianYtd": -2.23,
+      "pctUp": 47.4,
       "buckets": {
-        "sp500_software": 1.42,
-        "big_saas_outside": 24.97,
-        "gsi": -15.32
+        "sp500_software": 3.85,
+        "big_saas_outside": 27.48,
+        "gsi": -12.94
       },
-      "igvYtd": 4.22,
-      "spxYtd": 12.45
+      "igvYtd": 6.06,
+      "spxYtd": 13.1
     },
     {
-      "date": "2026-10-22",
-      "medianYtd": 1.15,
+      "date": "2026-10-23",
+      "medianYtd": 1.59,
       "pctUp": 52.6,
       "buckets": {
         "sp500_software": 2.04,
-        "big_saas_outside": 29.07,
-        "gsi": -11.75
+        "big_saas_outside": 32.43,
+        "gsi": -11.64
       },
-      "igvYtd": 5.96,
-      "spxYtd": 11.74
+      "igvYtd": 7.79,
+      "spxYtd": 11.16
     },
     {
-      "date": "2026-10-27",
-      "medianYtd": -0.16,
-      "pctUp": 49.1,
-      "buckets": {
-        "sp500_software": 4.97,
-        "big_saas_outside": 28.27,
-        "gsi": -17.05
-      },
-      "igvYtd": 8.95,
-      "spxYtd": 12.6
-    },
-    {
-      "date": "2026-10-30",
-      "medianYtd": 2.2,
+      "date": "2026-10-28",
+      "medianYtd": 0.31,
       "pctUp": 50.9,
       "buckets": {
-        "sp500_software": 8.19,
-        "big_saas_outside": 24.03,
-        "gsi": -18.44
+        "sp500_software": 2.18,
+        "big_saas_outside": 26.8,
+        "gsi": -16.88
       },
-      "igvYtd": 1.65,
-      "spxYtd": 10.52
+      "igvYtd": 9.07,
+      "spxYtd": 12.91
     },
     {
-      "date": "2026-11-03",
-      "medianYtd": -1.44,
-      "pctUp": 49.1,
+      "date": "2026-11-02",
+      "medianYtd": 1.46,
+      "pctUp": 50.9,
       "buckets": {
-        "sp500_software": 4.3,
-        "big_saas_outside": 21.2,
-        "gsi": -19.22
+        "sp500_software": 6.16,
+        "big_saas_outside": 23.53,
+        "gsi": -18.47
       },
-      "igvYtd": 0.06,
-      "spxYtd": 10.36
+      "igvYtd": -0.68,
+      "spxYtd": 9.96
     },
     {
-      "date": "2026-11-06",
-      "medianYtd": -0.7,
-      "pctUp": 49.1,
+      "date": "2026-11-04",
+      "medianYtd": 2.59,
+      "pctUp": 56.1,
       "buckets": {
-        "sp500_software": -2.36,
-        "big_saas_outside": 18.63,
-        "gsi": -18.93
+        "sp500_software": 2.29,
+        "big_saas_outside": 23.59,
+        "gsi": -17.6
       },
-      "igvYtd": -3.63,
-      "spxYtd": 7.56
+      "igvYtd": 0.93,
+      "spxYtd": 12.1
     },
     {
-      "date": "2026-11-11",
-      "medianYtd": 0.39,
+      "date": "2026-11-09",
+      "medianYtd": 0.67,
       "pctUp": 52.6,
       "buckets": {
-        "sp500_software": 1.86,
-        "big_saas_outside": 20.33,
-        "gsi": -18.78
+        "sp500_software": 0.09,
+        "big_saas_outside": 20.98,
+        "gsi": -19.99
       },
-      "igvYtd": -0.36,
-      "spxYtd": 11.09
+      "igvYtd": -1.11,
+      "spxYtd": 10.08
     },
     {
-      "date": "2026-11-13",
-      "medianYtd": 0.08,
-      "pctUp": 50.9,
+      "date": "2026-11-12",
+      "medianYtd": -1.08,
+      "pctUp": 49.1,
       "buckets": {
-        "sp500_software": 0.08,
-        "big_saas_outside": 21.49,
-        "gsi": -18.61
+        "sp500_software": 1.72,
+        "big_saas_outside": 21.82,
+        "gsi": -18.27
       },
-      "igvYtd": -1.38,
-      "spxYtd": 10.25
+      "igvYtd": -1.12,
+      "spxYtd": 10.7
     },
     {
-      "date": "2026-11-18",
-      "medianYtd": -5.84,
+      "date": "2026-11-16",
+      "medianYtd": -1.97,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": -5.84,
-        "big_saas_outside": 17.57,
-        "gsi": -23.09
+        "sp500_software": -2.26,
+        "big_saas_outside": 18.23,
+        "gsi": -19.29
       },
-      "igvYtd": -5.52,
-      "spxYtd": 6.78
+      "igvYtd": -3.51,
+      "spxYtd": 8.14
     },
     {
-      "date": "2026-11-23",
-      "medianYtd": -4.33,
-      "pctUp": 44.8,
+      "date": "2026-11-19",
+      "medianYtd": -6.74,
+      "pctUp": 43.9,
       "buckets": {
-        "sp500_software": -3.54,
-        "big_saas_outside": 14.3,
-        "gsi": -20.49
+        "sp500_software": -7.27,
+        "big_saas_outside": 13.21,
+        "gsi": -24.28
       },
-      "igvYtd": -7.15,
-      "spxYtd": 5.52
+      "igvYtd": -6.34,
+      "spxYtd": 4.63
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-11-24",
+      "medianYtd": -3.57,
+      "pctUp": 46.6,
+      "buckets": {
+        "sp500_software": -4.21,
+        "big_saas_outside": 16.21,
+        "gsi": -19.45
+      },
+      "igvYtd": -7.07,
+      "spxYtd": 5.0
+    },
+    {
+      "date": "2026-11-26",
       "medianYtd": -2.29,
       "pctUp": 46.6,
       "buckets": {
         "sp500_software": -3.06,
         "big_saas_outside": 14.56,
-        "gsi": -17.87
+        "gsi": -14.66
       },
       "igvYtd": -7.39,
       "spxYtd": 4.73
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "medianYtd": -0.49,
       "pctUp": 50.0,
       "buckets": {
-        "sp500_software": -2.92,
+        "sp500_software": -2.93,
         "big_saas_outside": 19.34,
-        "gsi": -16.85
+        "gsi": -16.72
       },
-      "igvYtd": -3.62,
+      "igvYtd": -3.75,
       "spxYtd": 7.09
     }
   ]
