@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24",
-  "generatedAt": "2026-12-24T21:01:34+00:00",
+  "asOf": "2026-12-25",
+  "generatedAt": "2026-12-25T06:04:02+00:00",
   "baselineDate": "2026-01-01",
   "buckets": {
     "sp500_software": {
@@ -63,7 +63,7 @@
             "revenueGrowthPct": 27.4,
             "operatingMarginPct": 51.0,
             "ruleOf40": 78.4,
-            "marketCap": 13367997440
+            "marketCap": 13580523520
           }
         },
         {
@@ -122,7 +122,7 @@
             "revenueGrowthPct": 12.1,
             "operatingMarginPct": 29.8,
             "ruleOf40": 41.9,
-            "marketCap": 73507954688
+            "marketCap": 74933321728
           }
         },
         {
@@ -217,7 +217,7 @@
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": 12.8,
             "ruleOf40": 33.3,
-            "marketCap": 81040564224
+            "marketCap": 83303219200
           }
         },
         {
@@ -276,7 +276,7 @@
             "revenueGrowthPct": 12.9,
             "operatingMarginPct": -8.6,
             "ruleOf40": 4.3,
-            "marketCap": 2425811200
+            "marketCap": 2542246656
           }
         },
         {
@@ -309,7 +309,7 @@
             224.1682,
             210.3078,
             182.2198,
-            147.4696,
+            147.4697,
             140.5891,
             132.0018,
             114.5663,
@@ -335,7 +335,7 @@
             "revenueGrowthPct": 37.6,
             "operatingMarginPct": 35.3,
             "ruleOf40": 72.9,
-            "marketCap": 369889640448
+            "marketCap": 376859230208
           }
         },
         {
@@ -394,7 +394,7 @@
             "revenueGrowthPct": 13.4,
             "operatingMarginPct": 21.5,
             "ruleOf40": 34.9,
-            "marketCap": 122424803328
+            "marketCap": 124709314560
           }
         },
         {
@@ -453,7 +453,7 @@
             "revenueGrowthPct": 10.8,
             "operatingMarginPct": 35.4,
             "ruleOf40": 46.2,
-            "marketCap": 79809347584
+            "marketCap": 81459560448
           }
         },
         {
@@ -512,7 +512,7 @@
             "revenueGrowthPct": -1.3,
             "operatingMarginPct": 20.3,
             "ruleOf40": 19.0,
-            "marketCap": 10803311616
+            "marketCap": 11055006720
           }
         },
         {
@@ -571,7 +571,7 @@
             "revenueGrowthPct": 16.6,
             "operatingMarginPct": 28.0,
             "ruleOf40": 44.6,
-            "marketCap": 44886401024
+            "marketCap": 45483360256
           }
         },
         {
@@ -630,7 +630,7 @@
             "revenueGrowthPct": 11.2,
             "operatingMarginPct": 12.8,
             "ruleOf40": 24.0,
-            "marketCap": 38739259392
+            "marketCap": 39755517952
           }
         },
         {
@@ -689,7 +689,7 @@
             "revenueGrowthPct": 23.7,
             "operatingMarginPct": 7.6,
             "ruleOf40": 31.3,
-            "marketCap": 31564734464
+            "marketCap": 32408438784
           }
         },
         {
@@ -748,7 +748,7 @@
             "revenueGrowthPct": 15.9,
             "operatingMarginPct": 14.5,
             "ruleOf40": 30.4,
-            "marketCap": 80379879424
+            "marketCap": 81011638272
           }
         },
         {
@@ -807,7 +807,7 @@
             "revenueGrowthPct": 22.0,
             "operatingMarginPct": 29.9,
             "ruleOf40": 51.9,
-            "marketCap": 76463939584
+            "marketCap": 76721856512
           }
         },
         {
@@ -866,7 +866,7 @@
             "revenueGrowthPct": 8.7,
             "operatingMarginPct": 15.7,
             "ruleOf40": 24.4,
-            "marketCap": 16106980352
+            "marketCap": 16271585280
           }
         },
         {
@@ -889,11 +889,11 @@
             390.4007,
             406.9714,
             397.031,
-            363.7901,
+            363.7902,
             370.659,
             390.7685,
-            413.2737,
-            411.9714,
+            413.2736,
+            411.9715,
             410.202,
             418.552,
             448.5276,
@@ -925,7 +925,7 @@
             "revenueGrowthPct": 18.8,
             "operatingMarginPct": 47.1,
             "ruleOf40": 65.9,
-            "marketCap": 3417608814592
+            "marketCap": 3465285206016
           }
         },
         {
@@ -984,7 +984,7 @@
             "revenueGrowthPct": 7.6,
             "operatingMarginPct": 28.0,
             "ruleOf40": 35.6,
-            "marketCap": 44233633792
+            "marketCap": 44777340928
           }
         },
         {
@@ -1043,7 +1043,7 @@
             "revenueGrowthPct": -24.7,
             "operatingMarginPct": 34.6,
             "ruleOf40": 9.9,
-            "marketCap": 21415915520
+            "marketCap": 21471518720
           }
         },
         {
@@ -1102,7 +1102,7 @@
             "revenueGrowthPct": 95.9,
             "operatingMarginPct": 45.6,
             "ruleOf40": 141.5,
-            "marketCap": 500765884416
+            "marketCap": 501561032704
           }
         },
         {
@@ -1161,7 +1161,7 @@
             "revenueGrowthPct": 12.2,
             "operatingMarginPct": 43.2,
             "ruleOf40": 55.4,
-            "marketCap": 19121289216
+            "marketCap": 19471321088
           }
         },
         {
@@ -1220,7 +1220,7 @@
             "revenueGrowthPct": 6.4,
             "operatingMarginPct": 10.5,
             "ruleOf40": 16.9,
-            "marketCap": 16944043008
+            "marketCap": 17104136192
           }
         },
         {
@@ -1251,7 +1251,7 @@
             284.1256,
             301.3197,
             283.7975,
-            281.8383,
+            281.8384,
             263.4509,
             254.2025,
             265.3006,
@@ -1279,7 +1279,7 @@
             "revenueGrowthPct": 5.7,
             "operatingMarginPct": 68.1,
             "ruleOf40": 73.8,
-            "marketCap": 30323083264
+            "marketCap": 30710589440
           }
         },
         {
@@ -1338,7 +1338,7 @@
             "revenueGrowthPct": 35.2,
             "operatingMarginPct": 2.4,
             "ruleOf40": 37.6,
-            "marketCap": 70475505664
+            "marketCap": 71064010752
           }
         },
         {
@@ -1397,7 +1397,7 @@
             "revenueGrowthPct": 10.2,
             "operatingMarginPct": 33.9,
             "ruleOf40": 44.1,
-            "marketCap": 11009204224
+            "marketCap": 11058742272
           }
         },
         {
@@ -1456,7 +1456,7 @@
             "revenueGrowthPct": 39.2,
             "operatingMarginPct": -7.9,
             "ruleOf40": 31.3,
-            "marketCap": 141697548288
+            "marketCap": 142253064192
           }
         },
         {
@@ -1515,7 +1515,7 @@
             "revenueGrowthPct": 28.3,
             "operatingMarginPct": -1.3,
             "ruleOf40": 27.0,
-            "marketCap": 264935456768
+            "marketCap": 267584094208
           }
         },
         {
@@ -1574,7 +1574,7 @@
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": 32.9,
             "ruleOf40": 53.4,
-            "marketCap": 146508480512
+            "marketCap": 148514226176
           }
         },
         {
@@ -1633,7 +1633,7 @@
             "revenueGrowthPct": 39.2,
             "operatingMarginPct": 4.9,
             "ruleOf40": 44.1,
-            "marketCap": 407708598272
+            "marketCap": 411279949824
           }
         }
       ]
@@ -1698,7 +1698,7 @@
             "revenueGrowthPct": 17.1,
             "operatingMarginPct": 5.5,
             "ruleOf40": 22.6,
-            "marketCap": 7662928896
+            "marketCap": 7862181888
           }
         },
         {
@@ -1757,7 +1757,7 @@
             "revenueGrowthPct": 19.2,
             "operatingMarginPct": 5.8,
             "ruleOf40": 25.0,
-            "marketCap": 2803196672
+            "marketCap": 2856884992
           }
         },
         {
@@ -1816,7 +1816,7 @@
             "revenueGrowthPct": 12.2,
             "operatingMarginPct": 12.5,
             "ruleOf40": 24.7,
-            "marketCap": 4714363904
+            "marketCap": 4866440192
           }
         },
         {
@@ -1875,7 +1875,7 @@
             "revenueGrowthPct": 24.4,
             "operatingMarginPct": 1.3,
             "ruleOf40": 25.7,
-            "marketCap": 22717212672
+            "marketCap": 22712379392
           }
         },
         {
@@ -1934,7 +1934,7 @@
             "revenueGrowthPct": 21.3,
             "operatingMarginPct": 7.3,
             "ruleOf40": 28.6,
-            "marketCap": 19783049216
+            "marketCap": 19968968704
           }
         },
         {
@@ -1942,11 +1942,11 @@
           "name": "Dassault Syst\u00e8mes",
           "currency": "EUR",
           "baseline": 23.09,
-          "last": 23.47,
-          "lastDate": "2026-12-24",
-          "ytdPct": 1.65,
-          "fromHighPct": -10.39,
-          "fromLowPct": 49.03,
+          "last": 23.46,
+          "lastDate": "2026-12-23",
+          "ytdPct": 1.61,
+          "fromHighPct": -10.42,
+          "fromLowPct": 48.97,
           "sparkline": [
             23.0892,
             24.4114,
@@ -1954,46 +1954,46 @@
             22.6057,
             22.0926,
             16.5078,
-            18.1408,
+            17.7856,
             18.4862,
             18.1754,
             16.567,
             17.386,
             17.8201,
             19.0091,
-            19.3397,
+            19.0289,
             18.8217,
-            20.0501,
+            19.7196,
             20.26,
             19.69,
-            17.08,
+            17.315,
             17.93,
-            18.66,
+            18.425,
             18.45,
-            19.88,
-            20.75,
+            18.425,
+            20.05,
             22.1,
-            22.23,
+            22.24,
             23.09,
-            20.46,
-            20.9,
-            21.07,
-            21.4,
-            22.49,
-            24.06,
+            20.56,
+            21.01,
+            21.17,
+            20.63,
+            22.54,
+            23.58,
             25.26,
-            25.26,
-            23.45,
-            22.65,
-            23.53,
-            22.58,
-            23.47
+            25.75,
+            24.4,
+            22.3,
+            23.43,
+            23.02,
+            23.46
           ],
           "fundamentals": {
             "revenueGrowthPct": 6.3,
             "operatingMarginPct": 25.5,
             "ruleOf40": 31.8,
-            "marketCap": 30834577408
+            "marketCap": 30847719424
           }
         },
         {
@@ -2052,7 +2052,7 @@
             "revenueGrowthPct": 18.7,
             "operatingMarginPct": -1.2,
             "ruleOf40": 17.5,
-            "marketCap": 11004484608
+            "marketCap": 11207939072
           }
         },
         {
@@ -2111,7 +2111,7 @@
             "revenueGrowthPct": 17.1,
             "operatingMarginPct": 0.4,
             "ruleOf40": 17.5,
-            "marketCap": 8182183424
+            "marketCap": 8261457920
           }
         },
         {
@@ -2170,7 +2170,7 @@
             "revenueGrowthPct": 12.5,
             "operatingMarginPct": 6.2,
             "ruleOf40": 18.7,
-            "marketCap": 5307422720
+            "marketCap": 5310004224
           }
         },
         {
@@ -2229,7 +2229,7 @@
             "revenueGrowthPct": 30.1,
             "operatingMarginPct": 3.4,
             "ruleOf40": 33.5,
-            "marketCap": 25109741568
+            "marketCap": 25344739328
           }
         },
         {
@@ -2288,7 +2288,7 @@
             "revenueGrowthPct": 19.9,
             "operatingMarginPct": 7.7,
             "ruleOf40": 27.6,
-            "marketCap": 26970142720
+            "marketCap": 27267231744
           }
         },
         {
@@ -2347,7 +2347,7 @@
             "revenueGrowthPct": 20.5,
             "operatingMarginPct": -2.9,
             "ruleOf40": 17.6,
-            "marketCap": 47144329216
+            "marketCap": 47502131200
           }
         },
         {
@@ -2406,7 +2406,7 @@
             "revenueGrowthPct": 0.5,
             "operatingMarginPct": 26.6,
             "ruleOf40": 27.1,
-            "marketCap": 7707393536
+            "marketCap": 7720310784
           }
         },
         {
@@ -2465,7 +2465,7 @@
             "revenueGrowthPct": 43.1,
             "operatingMarginPct": -19.0,
             "ruleOf40": 24.1,
-            "marketCap": 104348794880
+            "marketCap": 106307895296
           }
         },
         {
@@ -2524,7 +2524,7 @@
             "revenueGrowthPct": 20.2,
             "operatingMarginPct": -8.1,
             "ruleOf40": 12.1,
-            "marketCap": 8773987328
+            "marketCap": 8815562752
           }
         },
         {
@@ -2583,7 +2583,7 @@
             "revenueGrowthPct": 10.6,
             "operatingMarginPct": 10.9,
             "ruleOf40": 21.5,
-            "marketCap": 6355056640
+            "marketCap": 6359203328
           }
         },
         {
@@ -2642,7 +2642,7 @@
             "revenueGrowthPct": 39.9,
             "operatingMarginPct": 12.5,
             "ruleOf40": 52.4,
-            "marketCap": 9676918784
+            "marketCap": 9772495872
           }
         },
         {
@@ -2701,7 +2701,7 @@
             "revenueGrowthPct": 30.9,
             "operatingMarginPct": -6.8,
             "ruleOf40": 24.1,
-            "marketCap": 14636913664
+            "marketCap": 14638159872
           }
         },
         {
@@ -2760,7 +2760,7 @@
             "revenueGrowthPct": 12.4,
             "operatingMarginPct": 10.0,
             "ruleOf40": 22.4,
-            "marketCap": 40429101056
+            "marketCap": 40324124672
           }
         }
       ]
@@ -2825,7 +2825,7 @@
             "revenueGrowthPct": 1.4,
             "operatingMarginPct": 22.3,
             "ruleOf40": 23.7,
-            "marketCap": 48486404096
+            "marketCap": 48324374528
           }
         },
         {
@@ -2833,58 +2833,58 @@
           "name": "Infosys (NSE)",
           "currency": "INR",
           "baseline": 1559.55,
-          "last": 1106.0,
-          "lastDate": "2026-12-23",
-          "ytdPct": -29.08,
-          "fromHighPct": -31.6,
-          "fromLowPct": 14.82,
+          "last": 1083.5,
+          "lastDate": "2026-12-24",
+          "ytdPct": -30.52,
+          "fromHighPct": -32.99,
+          "fromLowPct": 12.49,
           "sparkline": [
             1559.5537,
             1544.5303,
             1608.7382,
-            1594.6719,
+            1587.9736,
             1442.1421,
             1306.741,
             1220.5244,
             1249.5186,
             1194.4968,
-            1202.6305,
+            1223.2039,
             1249.9012,
             1249.0402,
             1187.1287,
             1118.0406,
-            1091.1519,
-            1142.2501,
-            1110.8638,
+            1074.693,
+            1130.2888,
+            1150.6708,
             1129.4277,
             1131.7738,
             1017.8828,
-            1018.8604,
-            1068.425,
-            1028.5387,
+            1047.7976,
+            1052.1969,
+            1023.944,
             1104.792,
             1156.5073,
             1090.0302,
-            1094.9182,
-            1104.9875,
-            1014.4612,
-            1006.3472,
+            1085.9243,
+            1104.6942,
+            1052.8811,
+            997.6464,
             1011.8217,
-            997.1577,
-            1141.8433,
-            1120.8247,
-            1181.4,
-            1130.0,
+            1038.3148,
+            1127.5214,
+            1158.4625,
+            1154.1,
+            1108.8,
             1151.3,
-            1221.9,
-            1164.1,
-            1106.0
+            1228.9,
+            1127.8,
+            1083.5
           ],
           "fundamentals": {
             "revenueGrowthPct": 1.4,
             "operatingMarginPct": 22.3,
             "ruleOf40": 23.7,
-            "marketCap": 4388485332992
+            "marketCap": 4388890083328
           }
         },
         {
@@ -2943,7 +2943,7 @@
             "revenueGrowthPct": 9.1,
             "operatingMarginPct": 16.0,
             "ruleOf40": 25.1,
-            "marketCap": 20580356096
+            "marketCap": 20283523072
           }
         },
         {
@@ -3002,7 +3002,7 @@
             "revenueGrowthPct": 4.6,
             "operatingMarginPct": 16.3,
             "ruleOf40": 20.9,
-            "marketCap": 26696658944
+            "marketCap": 27107926016
           }
         },
         {
@@ -3061,7 +3061,7 @@
             "revenueGrowthPct": 2.3,
             "operatingMarginPct": 11.4,
             "ruleOf40": 13.7,
-            "marketCap": 7950966784
+            "marketCap": 7992295424
           }
         },
         {
@@ -3069,52 +3069,52 @@
           "name": "Tata Consultancy Services",
           "currency": "INR",
           "baseline": 3093.87,
-          "last": 2500.0,
-          "lastDate": "2026-12-23",
-          "ytdPct": -19.2,
-          "fromHighPct": -20.87,
-          "fromLowPct": 27.46,
+          "last": 2474.9,
+          "lastDate": "2026-12-24",
+          "ytdPct": -20.01,
+          "fromHighPct": -21.66,
+          "fromLowPct": 26.18,
           "sparkline": [
-            3093.8716,
-            3075.0825,
-            3087.8428,
-            3123.469,
-            2871.1592,
+            3093.8718,
+            3075.0828,
+            3087.843,
+            3069.1025,
+            2871.1589,
             2641.7864,
             2512.0688,
-            2517.0469,
+            2517.0466,
             2352.7769,
-            2326.7163,
+            2341.3572,
             2414.6587,
-            2493.719,
+            2493.7188,
             2461.4116,
             2373.0789,
-            2245.2161,
-            2271.667,
-            2234.7024,
+            2218.3745,
+            2271.4717,
+            2272.7898,
             2127.9583,
-            2199.1868,
-            2072.2612,
-            2035.5587,
-            2177.0269,
-            2196.6226,
+            2199.187,
+            2072.261,
+            2073.6462,
+            2177.6235,
+            2231.0396,
             2353.0908,
             2412.873,
             2267.9436,
-            2257.9963,
-            2307.8315,
-            2189.1624,
-            2093.8689,
+            2236.5105,
+            2291.8167,
+            2239.0969,
+            2078.5503,
             2064.0276,
-            2113.7632,
-            2529.0,
-            2478.0,
-            2498.5,
-            2406.6001,
+            2257.3,
+            2506.8999,
+            2502.6001,
+            2475.3999,
+            2379.5,
             2572.5,
-            2664.6001,
-            2630.0,
-            2500.0
+            2667.1001,
+            2562.1001,
+            2474.8999
           ],
           "fundamentals": {
             "revenueGrowthPct": 11.2,
@@ -3146,7 +3146,7 @@
             193.3818,
             186.6111,
             174.7598,
-            176.2793,
+            176.2792,
             168.9469,
             175.6813,
             183.3763,
@@ -3178,7 +3178,7 @@
             "revenueGrowthPct": 3.7,
             "operatingMarginPct": 16.5,
             "ruleOf40": 20.2,
-            "marketCap": 132047929344
+            "marketCap": 133150834688
           }
         },
         {
@@ -3186,11 +3186,11 @@
           "name": "Capgemini",
           "currency": "EUR",
           "baseline": 136.36,
-          "last": 129.75,
-          "lastDate": "2026-12-24",
-          "ytdPct": -4.85,
-          "fromHighPct": -11.22,
-          "fromLowPct": 50.77,
+          "last": 128.95,
+          "lastDate": "2026-12-23",
+          "ytdPct": -5.44,
+          "fromHighPct": -11.77,
+          "fromLowPct": 49.84,
           "sparkline": [
             136.3637,
             139.9483,
@@ -3198,46 +3198,46 @@
             123.8657,
             110.1566,
             100.4683,
-            101.4371,
+            98.0946,
             106.3297,
             101.7762,
             94.229,
             99.6448,
             102.9873,
             97.5133,
-            102.1637,
+            102.7935,
             93.7252,
-            99.887,
+            99.2572,
             105.7,
             100.5,
-            89.0,
+            97.66,
             89.68,
-            93.82,
+            92.8,
             92.92,
-            89.88,
-            107.2,
+            86.06,
+            102.5,
             109.5,
-            109.55,
+            110.35,
             109.45,
-            105.55,
-            105.65,
-            104.5,
-            108.4,
-            118.0,
-            126.8,
+            105.1,
+            108.7,
+            103.75,
+            108.9,
+            119.3,
+            125.05,
             127.65,
-            123.2,
-            119.25,
-            121.75,
-            126.05,
-            120.1,
-            129.75
+            123.3,
+            120.65,
+            121.0,
+            127.85,
+            123.8,
+            128.95
           ],
           "fundamentals": {
             "revenueGrowthPct": 8.8,
             "operatingMarginPct": 11.2,
             "ruleOf40": 20.0,
-            "marketCap": 21057818624
+            "marketCap": 21188460544
           }
         },
         {
@@ -3296,7 +3296,7 @@
             "revenueGrowthPct": 7.3,
             "operatingMarginPct": 14.9,
             "ruleOf40": 22.2,
-            "marketCap": 7219188736
+            "marketCap": 7249289728
           }
         },
         {
@@ -3312,25 +3312,25 @@
           "sparkline": [
             283.7187,
             303.8466,
-            286.804,
+            286.8041,
             298.5129,
             288.4295,
             250.861,
             235.1308,
             247.9734,
             250.6946,
-            236.5599,
+            236.56,
             241.5228,
             235.1896,
             226.1939,
             227.2902,
             220.4336,
             221.8634,
-            293.6485,
+            293.6486,
             276.9053,
             258.6927,
             267.8434,
-            301.8624,
+            301.8625,
             208.2558,
             211.2041,
             223.1552,
@@ -3355,7 +3355,7 @@
             "revenueGrowthPct": 4.7,
             "operatingMarginPct": 18.4,
             "ruleOf40": 23.1,
-            "marketCap": 264709423104
+            "marketCap": 268915228672
           }
         },
         {
@@ -3414,7 +3414,7 @@
             "revenueGrowthPct": -4.0,
             "operatingMarginPct": 2.6,
             "ruleOf40": -1.4,
-            "marketCap": 2193691136
+            "marketCap": 2232558848
           }
         }
       ]
@@ -4502,7 +4502,7 @@
       "buckets": {
         "sp500_software": -8.01,
         "big_saas_outside": 27.18,
-        "gsi": -19.2
+        "gsi": -20.01
       },
       "igvYtd": 2.21,
       "spxYtd": 8.35
