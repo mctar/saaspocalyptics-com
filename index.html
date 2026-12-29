@@ -35,6 +35,45 @@
     />
   </head>
   <body>
+    <!-- Annual feature promotion: 29 Dec 2026 through 12 Jan 2027; permanent article stays online. -->
+    <style>
+      #annual-feature[hidden]{display:none!important}
+      #annual-feature{background:#17292d;color:#eee9d9;font-family:Georgia,"Times New Roman",serif;border-bottom:3px solid #f06b49}
+      #annual-feature .af-wrap{max-width:1024px;margin:0 auto;padding:23px 24px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
+      #annual-feature .af-kicker{font:600 11px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:#7bbab0;margin:0 0 9px}
+      #annual-feature h2{font:400 clamp(27px,4vw,48px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:0;color:#eee9d9}
+      #annual-feature h2 em{color:#f06b49;font-weight:400}
+      #annual-feature .af-deck{font:400 16px/1.45 Georgia,serif;color:#dce4d9;margin:10px 0 13px;max-width:42ch}
+      #annual-feature .af-link{display:inline-block;color:#eee9d9;font:650 13px/1.45 system-ui,sans-serif;text-decoration:none;border-bottom:1px solid #f06b49;padding:2px 0}
+      #annual-feature a:hover{color:#f06b49}
+      #annual-feature a:focus-visible{outline:2px solid #f06b49;outline-offset:5px}
+      #annual-feature .af-art{display:block;overflow:hidden;min-width:0;aspect-ratio:1.9;border:1px solid #70827a}
+      #annual-feature img{display:block;width:100%;height:100%;object-fit:cover}
+      @media(max-width:650px){#annual-feature .af-wrap{grid-template-columns:1fr;gap:13px;padding:18px 16px}#annual-feature .af-art{max-width:420px}#annual-feature .af-deck{font-size:15px}}
+    </style>
+    <section id="annual-feature" hidden aria-labelledby="annual-feature-title" data-feature-expires="2027-01-12T21:46:00+01:00">
+      <div class="af-wrap">
+        <div>
+          <p class="af-kicker">Featured story · 2026 annual review</p>
+          <h2 id="annual-feature-title">The year of the <em>SaaSpocalypse.</em></h2>
+          <p class="af-deck">The market did not bury software. It split it open. An interactive visual essay by Thordur Arnason.</p>
+          <a class="af-link" href="/features/year-of-the-saaspocalypse-2026/">Read the full feature →</a>
+        </div>
+        <a class="af-art" href="/features/year-of-the-saaspocalypse-2026/" aria-label="Read The year of the SaaSpocalypse">
+          <img src="/features/year-of-the-saaspocalypse-2026/share.png" width="1200" height="630" alt="" fetchpriority="high">
+        </a>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var el = document.getElementById('annual-feature');
+        var expires = Date.parse(el.getAttribute('data-feature-expires'));
+        function sync() { el.hidden = Date.now() >= expires; }
+        sync();
+        if (!el.hidden) setTimeout(sync, Math.max(0, expires - Date.now()));
+        document.addEventListener('visibilitychange', sync);
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
