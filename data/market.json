@@ -1,6 +1,6 @@
 {
   "asOf": "2027-01-02",
-  "generatedAt": "2027-01-02T06:02:47+00:00",
+  "generatedAt": "2027-01-02T14:04:34+00:00",
   "baselineDate": "2026-01-01",
   "buckets": {
     "sp500_software": {
@@ -310,7 +310,7 @@
             179.0029,
             188.4053,
             188.4152,
-            242.8339,
+            242.834,
             199.8232,
             182.9743,
             145.5038,
@@ -429,7 +429,7 @@
             164.6591,
             175.0546,
             199.4099,
-            169.703,
+            169.7029,
             151.0882,
             155.946,
             161.7593,
@@ -885,7 +885,7 @@
           "fromLowPct": 30.11,
           "sparkline": [
             469.0524,
-            473.2575,
+            473.2576,
             447.4316,
             426.753,
             409.8729,
@@ -946,23 +946,23 @@
             431.2657,
             429.1319,
             404.4096,
-            368.4328,
+            368.4327,
             346.2115,
-            329.4983,
+            329.4984,
             347.0948,
-            351.2036,
+            351.2035,
             348.1468,
-            341.8247,
+            341.8248,
             357.034,
             360.0688,
             351.6312,
-            353.4521,
+            353.452,
             314.6671,
             322.4579,
             334.8158,
             332.4278,
             328.607,
-            336.6964,
+            336.6963,
             355.0467,
             361.9294,
             389.9389,
@@ -2837,52 +2837,52 @@
           "name": "Infosys (NSE)",
           "currency": "INR",
           "baseline": 1559.55,
-          "last": 1086.4,
-          "lastDate": "2026-12-31",
-          "ytdPct": -30.34,
-          "fromHighPct": -32.81,
-          "fromLowPct": 12.79,
+          "last": 1074.0,
+          "lastDate": "2027-01-01",
+          "ytdPct": -31.13,
+          "fromHighPct": -33.58,
+          "fromLowPct": 11.5,
           "sparkline": [
             1559.5537,
             1544.5303,
             1587.3995,
             1587.9736,
             1442.1421,
-            1306.741,
+            1331.2377,
             1234.4951,
             1252.0065,
             1195.9323,
             1223.9692,
             1281.6703,
             1262.3409,
-            1104.8353,
+            1119.8586,
             1116.8922,
             1047.8042,
-            1123.8776,
+            1118.1364,
             1169.9044,
             1089.639,
-            1027.8545,
-            977.9966,
+            1041.5409,
+            963.2347,
             1027.2679,
             1071.9445,
-            1055.0319,
-            1141.3545,
+            1080.9384,
+            1147.7089,
             1148.6865,
-            1095.8958,
-            1108.4092,
+            1104.6942,
+            1130.1119,
             1011.8217,
-            1027.8545,
-            980.7339,
-            969.7847,
-            1135.1954,
-            1136.9552,
-            1128.2,
+            1015.2433,
+            992.6606,
+            974.6727,
+            1105.3785,
+            1097.9977,
+            1167.4,
             1145.1,
-            1130.0,
-            1151.8,
-            1204.0,
-            1118.1,
-            1086.4
+            1183.0,
+            1171.3,
+            1189.2,
+            1106.0,
+            1074.0
           ],
           "fundamentals": {
             "revenueGrowthPct": 1.4,
@@ -3073,52 +3073,52 @@
           "name": "Tata Consultancy Services",
           "currency": "INR",
           "baseline": 3093.87,
-          "last": 2518.9,
-          "lastDate": "2026-12-31",
-          "ytdPct": -18.58,
-          "fromHighPct": -20.27,
-          "fromLowPct": 28.43,
+          "last": 2506.0,
+          "lastDate": "2027-01-01",
+          "ytdPct": -19.0,
+          "fromHighPct": -20.68,
+          "fromLowPct": 27.77,
           "sparkline": [
             3093.8718,
             3075.0828,
             3028.0107,
             3069.1025,
             2871.1589,
-            2641.7864,
-            2566.3374,
+            2652.3276,
+            2566.3376,
             2496.3545,
-            2351.5081,
-            2320.4695,
+            2351.5078,
+            2320.4697,
             2478.9807,
-            2515.1921,
-            2339.5027,
-            2377.0806,
-            2192.2161,
-            2261.8086,
+            2515.1919,
+            2388.9888,
+            2377.0803,
+            2192.2163,
+            2283.4741,
             2217.6865,
             2112.7231,
-            2102.2368,
-            2009.7383,
+            2105.0066,
+            1961.3621,
             2027.5454,
             2257.0017,
-            2283.4612,
-            2446.9917,
+            2385.3196,
+            2400.2402,
             2362.4412,
-            2289.8271,
-            2386.6128,
+            2272.022,
+            2356.4729,
             2196.3242,
-            2093.8689,
-            2059.7502,
-            2069.2996,
-            2465.0,
-            2496.8999,
-            2436.0,
+            2117.4436,
+            2021.6528,
+            2065.0222,
+            2460.8999,
+            2460.0,
+            2495.7,
             2405.0,
-            2517.3,
+            2640.3,
+            2546.0,
+            2614.5,
             2500.0,
-            2646.6001,
-            2533.0,
-            2518.8999
+            2506.0
           ],
           "fundamentals": {
             "revenueGrowthPct": 11.2,
@@ -3273,13 +3273,13 @@
             28.9919,
             31.5129,
             32.5371,
-            31.8838,
+            31.8837,
             27.9812,
             27.2384,
             29.358,
             30.3485,
             34.2807,
-            34.9345,
+            34.9344,
             33.5379,
             37.2324,
             37.1333,
@@ -3316,10 +3316,10 @@
           "fromLowPct": 37.61,
           "sparkline": [
             283.7187,
-            303.8467,
+            303.8466,
             286.8041,
             298.5129,
-            285.5909,
+            285.5908,
             250.861,
             235.1308,
             244.9096,
@@ -3493,16 +3493,16 @@
       "spxYtd": 1.19
     },
     {
-      "date": "2026-01-21",
-      "medianYtd": -4.71,
-      "pctUp": 26.3,
+      "date": "2026-01-22",
+      "medianYtd": -2.56,
+      "pctUp": 40.4,
       "buckets": {
-        "sp500_software": -6.1,
-        "big_saas_outside": -6.25,
-        "gsi": 1.51
+        "sp500_software": -3.26,
+        "big_saas_outside": -4.38,
+        "gsi": 1.09
       },
-      "igvYtd": -7.04,
-      "spxYtd": 0.25
+      "igvYtd": -5.53,
+      "spxYtd": 0.8
     },
     {
       "date": "2026-01-26",
@@ -3613,28 +3613,28 @@
       "spxYtd": 0.3
     },
     {
-      "date": "2026-03-03",
-      "medianYtd": -17.55,
+      "date": "2026-03-04",
+      "medianYtd": -16.86,
       "pctUp": 5.3,
       "buckets": {
-        "sp500_software": -13.7,
-        "big_saas_outside": -21.65,
-        "gsi": -20.44
+        "sp500_software": -12.0,
+        "big_saas_outside": -22.33,
+        "gsi": -19.47
       },
-      "igvYtd": -18.03,
-      "spxYtd": -0.61
+      "igvYtd": -16.54,
+      "spxYtd": 0.16
     },
     {
-      "date": "2026-03-06",
-      "medianYtd": -14.05,
-      "pctUp": 8.8,
+      "date": "2026-03-09",
+      "medianYtd": -15.26,
+      "pctUp": 10.5,
       "buckets": {
-        "sp500_software": -9.44,
-        "big_saas_outside": -16.72,
-        "gsi": -19.31
+        "sp500_software": -9.06,
+        "big_saas_outside": -16.18,
+        "gsi": -20.06
       },
-      "igvYtd": -14.28,
-      "spxYtd": -1.73
+      "igvYtd": -14.53,
+      "spxYtd": -0.91
     },
     {
       "date": "2026-03-11",
@@ -3733,40 +3733,40 @@
       "spxYtd": -0.61
     },
     {
-      "date": "2026-04-14",
-      "medianYtd": -23.37,
+      "date": "2026-04-15",
+      "medianYtd": -21.16,
       "pctUp": 7.0,
       "buckets": {
-        "sp500_software": -20.28,
-        "big_saas_outside": -26.82,
-        "gsi": -23.2
+        "sp500_software": -17.38,
+        "big_saas_outside": -25.2,
+        "gsi": -21.16
       },
-      "igvYtd": -22.55,
-      "spxYtd": 1.59
+      "igvYtd": -19.14,
+      "spxYtd": 2.4
     },
     {
-      "date": "2026-04-17",
-      "medianYtd": -19.16,
+      "date": "2026-04-20",
+      "medianYtd": -19.8,
       "pctUp": 12.3,
       "buckets": {
-        "sp500_software": -16.38,
-        "big_saas_outside": -23.24,
-        "gsi": -20.33
+        "sp500_software": -14.45,
+        "big_saas_outside": -21.62,
+        "gsi": -21.71
       },
-      "igvYtd": -17.09,
-      "spxYtd": 3.9
+      "igvYtd": -15.9,
+      "spxYtd": 3.65
     },
     {
-      "date": "2026-04-22",
-      "medianYtd": -20.52,
-      "pctUp": 15.8,
+      "date": "2026-04-23",
+      "medianYtd": -23.76,
+      "pctUp": 12.3,
       "buckets": {
-        "sp500_software": -14.18,
-        "big_saas_outside": -20.81,
-        "gsi": -24.16
+        "sp500_software": -17.43,
+        "big_saas_outside": -26.19,
+        "gsi": -28.49
       },
-      "igvYtd": -13.53,
-      "spxYtd": 4.07
+      "igvYtd": -18.56,
+      "spxYtd": 3.64
     },
     {
       "date": "2026-04-27",
@@ -3853,52 +3853,52 @@
       "spxYtd": 8.56
     },
     {
-      "date": "2026-05-25",
-      "medianYtd": -24.46,
-      "pctUp": 24.6,
+      "date": "2026-05-26",
+      "medianYtd": -23.33,
+      "pctUp": 22.8,
       "buckets": {
-        "sp500_software": -12.86,
-        "big_saas_outside": -18.4,
-        "gsi": -30.19
+        "sp500_software": -14.83,
+        "big_saas_outside": -18.05,
+        "gsi": -31.33
       },
-      "igvYtd": -8.39,
-      "spxYtd": 8.97
+      "igvYtd": -8.35,
+      "spxYtd": 9.63
     },
     {
-      "date": "2026-05-28",
-      "medianYtd": -20.6,
-      "pctUp": 26.3,
+      "date": "2026-05-29",
+      "medianYtd": -18.56,
+      "pctUp": 28.1,
       "buckets": {
-        "sp500_software": -14.61,
-        "big_saas_outside": -19.23,
-        "gsi": -29.04
+        "sp500_software": -7.85,
+        "big_saas_outside": -14.18,
+        "gsi": -27.88
       },
-      "igvYtd": -6.76,
-      "spxYtd": 10.28
+      "igvYtd": -0.94,
+      "spxYtd": 10.52
     },
     {
-      "date": "2026-06-02",
-      "medianYtd": -16.32,
+      "date": "2026-06-03",
+      "medianYtd": -19.92,
       "pctUp": 33.3,
       "buckets": {
-        "sp500_software": -9.35,
-        "big_saas_outside": -6.85,
-        "gsi": -27.68
+        "sp500_software": -15.29,
+        "big_saas_outside": -11.66,
+        "gsi": -29.3
       },
-      "igvYtd": 2.06,
-      "spxYtd": 10.95
+      "igvYtd": -2.36,
+      "spxYtd": 10.14
     },
     {
-      "date": "2026-06-05",
-      "medianYtd": -19.8,
+      "date": "2026-06-08",
+      "medianYtd": -21.52,
       "pctUp": 29.8,
       "buckets": {
-        "sp500_software": -19.26,
-        "big_saas_outside": -13.99,
-        "gsi": -29.69
+        "sp500_software": -18.7,
+        "big_saas_outside": -13.83,
+        "gsi": -31.21
       },
-      "igvYtd": -6.6,
-      "spxYtd": 7.66
+      "igvYtd": -6.79,
+      "spxYtd": 7.98
     },
     {
       "date": "2026-06-10",
@@ -3973,76 +3973,76 @@
       "spxYtd": 9.11
     },
     {
-      "date": "2026-07-03",
-      "medianYtd": -22.66,
+      "date": "2026-07-06",
+      "medianYtd": -21.04,
       "pctUp": 29.8,
       "buckets": {
-        "sp500_software": -22.66,
-        "big_saas_outside": -11.36,
-        "gsi": -35.27
+        "sp500_software": -21.04,
+        "big_saas_outside": -10.44,
+        "gsi": -36.24
       },
-      "igvYtd": -8.8,
-      "spxYtd": 9.11
+      "igvYtd": -7.61,
+      "spxYtd": 9.9
     },
     {
-      "date": "2026-07-08",
-      "medianYtd": -22.27,
-      "pctUp": 31.6,
-      "buckets": {
-        "sp500_software": -21.23,
-        "big_saas_outside": -12.27,
-        "gsi": -35.4
-      },
-      "igvYtd": -9.86,
-      "spxYtd": 9.1
-    },
-    {
-      "date": "2026-07-13",
-      "medianYtd": -22.21,
-      "pctUp": 31.6,
-      "buckets": {
-        "sp500_software": -22.21,
-        "big_saas_outside": -11.93,
-        "gsi": -32.9
-      },
-      "igvYtd": -9.65,
-      "spxYtd": 9.58
-    },
-    {
-      "date": "2026-07-16",
-      "medianYtd": -23.87,
+      "date": "2026-07-09",
+      "medianYtd": -22.14,
       "pctUp": 29.8,
       "buckets": {
-        "sp500_software": -19.91,
-        "big_saas_outside": -11.67,
-        "gsi": -33.31
+        "sp500_software": -22.14,
+        "big_saas_outside": -9.2,
+        "gsi": -34.74
       },
-      "igvYtd": -8.68,
-      "spxYtd": 9.85
+      "igvYtd": -8.5,
+      "spxYtd": 9.99
     },
     {
-      "date": "2026-07-21",
-      "medianYtd": -24.18,
+      "date": "2026-07-14",
+      "medianYtd": -24.56,
       "pctUp": 29.8,
       "buckets": {
-        "sp500_software": -20.97,
-        "big_saas_outside": -10.73,
-        "gsi": -33.99
+        "sp500_software": -20.34,
+        "big_saas_outside": -11.82,
+        "gsi": -35.01
       },
-      "igvYtd": -10.51,
-      "spxYtd": 9.49
+      "igvYtd": -8.74,
+      "spxYtd": 9.99
     },
     {
-      "date": "2026-07-24",
-      "medianYtd": -25.56,
-      "pctUp": 28.1,
+      "date": "2026-07-17",
+      "medianYtd": -23.49,
+      "pctUp": 29.8,
       "buckets": {
-        "sp500_software": -24.7,
-        "big_saas_outside": -13.9,
-        "gsi": -34.75
+        "sp500_software": -21.14,
+        "big_saas_outside": -11.57,
+        "gsi": -33.03
       },
-      "igvYtd": -14.25,
-      "spxYtd": 8.07
+      "igvYtd": -9.55,
+      "spxYtd": 8.74
+    },
+    {
+      "date": "2026-07-22",
+      "medianYtd": -25.79,
+      "pctUp": 24.6,
+      "buckets": {
+        "sp500_software": -25.67,
+        "big_saas_outside": -14.14,
+        "gsi": -35.07
+      },
+      "igvYtd": -13.24,
+      "spxYtd": 9.34
+    },
+    {
+      "date": "2026-07-27",
+      "medianYtd": -22.07,
+      "pctUp": 29.8,
+      "buckets": {
+        "sp500_software": -21.21,
+        "big_saas_outside": -9.35,
+        "gsi": -32.35
+      },
+      "igvYtd": -11.39,
+      "spxYtd": 8.09
     },
     {
       "date": "2026-07-29",
@@ -4093,88 +4093,88 @@
       "spxYtd": 12.68
     },
     {
-      "date": "2026-08-13",
-      "medianYtd": -8.06,
-      "pctUp": 49.1,
+      "date": "2026-08-14",
+      "medianYtd": -6.1,
+      "pctUp": 45.6,
       "buckets": {
-        "sp500_software": 0.32,
-        "big_saas_outside": 18.18,
-        "gsi": -26.17
+        "sp500_software": -3.45,
+        "big_saas_outside": 15.18,
+        "gsi": -26.71
       },
-      "igvYtd": 3.59,
-      "spxYtd": 13.71
+      "igvYtd": 1.44,
+      "spxYtd": 13.52
     },
     {
-      "date": "2026-08-18",
-      "medianYtd": -7.36,
+      "date": "2026-08-19",
+      "medianYtd": -5.64,
       "pctUp": 43.9,
       "buckets": {
-        "sp500_software": -7.36,
-        "big_saas_outside": 12.52,
-        "gsi": -27.62
+        "sp500_software": -3.58,
+        "big_saas_outside": 14.88,
+        "gsi": -26.41
       },
-      "igvYtd": -0.62,
-      "spxYtd": 12.15
+      "igvYtd": 0.2,
+      "spxYtd": 12.39
     },
     {
-      "date": "2026-08-21",
-      "medianYtd": -4.76,
+      "date": "2026-08-24",
+      "medianYtd": -3.9,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": -2.81,
-        "big_saas_outside": 14.15,
-        "gsi": -25.99
+        "sp500_software": -3.23,
+        "big_saas_outside": 14.72,
+        "gsi": -26.56
       },
-      "igvYtd": 0.75,
-      "spxYtd": 11.9
+      "igvYtd": -0.15,
+      "spxYtd": 11.58
     },
     {
-      "date": "2026-08-26",
-      "medianYtd": -4.85,
+      "date": "2026-08-27",
+      "medianYtd": -2.23,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": -4.41,
-        "big_saas_outside": 9.22,
-        "gsi": -27.02
+        "sp500_software": -0.11,
+        "big_saas_outside": 15.43,
+        "gsi": -26.43
       },
-      "igvYtd": -0.21,
-      "spxYtd": 11.92
+      "igvYtd": 7.52,
+      "spxYtd": 12.72
     },
     {
-      "date": "2026-08-31",
-      "medianYtd": -1.08,
-      "pctUp": 49.1,
-      "buckets": {
-        "sp500_software": 2.06,
-        "big_saas_outside": 20.43,
-        "gsi": -22.86
-      },
-      "igvYtd": 7.19,
-      "spxYtd": 12.07
-    },
-    {
-      "date": "2026-09-03",
-      "medianYtd": -1.78,
+      "date": "2026-09-01",
+      "medianYtd": -3.25,
       "pctUp": 45.6,
       "buckets": {
-        "sp500_software": 0.55,
-        "big_saas_outside": 14.74,
-        "gsi": -24.18
+        "sp500_software": 0.85,
+        "big_saas_outside": 15.15,
+        "gsi": -23.83
       },
-      "igvYtd": 4.24,
-      "spxYtd": 12.97
+      "igvYtd": 3.49,
+      "spxYtd": 11.27
     },
     {
-      "date": "2026-09-08",
-      "medianYtd": -9.48,
+      "date": "2026-09-04",
+      "medianYtd": -5.7,
+      "pctUp": 40.4,
+      "buckets": {
+        "sp500_software": -4.2,
+        "big_saas_outside": 18.51,
+        "gsi": -25.92
+      },
+      "igvYtd": 1.92,
+      "spxYtd": 12.54
+    },
+    {
+      "date": "2026-09-09",
+      "medianYtd": -10.33,
       "pctUp": 38.6,
       "buckets": {
-        "sp500_software": -8.47,
-        "big_saas_outside": 18.37,
-        "gsi": -27.48
+        "sp500_software": -8.31,
+        "big_saas_outside": 13.94,
+        "gsi": -29.01
       },
-      "igvYtd": 0.06,
-      "spxYtd": 11.88
+      "igvYtd": -0.75,
+      "spxYtd": 11.34
     },
     {
       "date": "2026-09-11",
@@ -4213,100 +4213,100 @@
       "spxYtd": 13.21
     },
     {
-      "date": "2026-09-23",
-      "medianYtd": -8.14,
+      "date": "2026-09-24",
+      "medianYtd": -10.16,
       "pctUp": 40.4,
       "buckets": {
-        "sp500_software": -4.52,
-        "big_saas_outside": 13.63,
-        "gsi": -27.95
+        "sp500_software": -6.56,
+        "big_saas_outside": 12.11,
+        "gsi": -30.35
       },
-      "igvYtd": 5.36,
-      "spxYtd": 12.36
+      "igvYtd": 4.43,
+      "spxYtd": 12.33
     },
     {
-      "date": "2026-09-28",
-      "medianYtd": -13.07,
+      "date": "2026-09-29",
+      "medianYtd": -13.6,
       "pctUp": 38.6,
       "buckets": {
-        "sp500_software": -9.78,
-        "big_saas_outside": 8.71,
-        "gsi": -31.5
+        "sp500_software": -10.55,
+        "big_saas_outside": 11.94,
+        "gsi": -30.46
       },
-      "igvYtd": 2.76,
-      "spxYtd": 12.03
+      "igvYtd": 2.55,
+      "spxYtd": 11.84
     },
     {
-      "date": "2026-10-01",
-      "medianYtd": -11.99,
+      "date": "2026-10-02",
+      "medianYtd": -10.87,
       "pctUp": 40.4,
       "buckets": {
-        "sp500_software": -6.04,
-        "big_saas_outside": 18.04,
-        "gsi": -23.74
+        "sp500_software": -6.83,
+        "big_saas_outside": 19.63,
+        "gsi": -26.71
       },
-      "igvYtd": 5.49,
-      "spxYtd": 11.78
+      "igvYtd": 5.68,
+      "spxYtd": 12.6
     },
     {
-      "date": "2026-10-06",
-      "medianYtd": -9.74,
+      "date": "2026-10-07",
+      "medianYtd": -10.2,
       "pctUp": 42.1,
       "buckets": {
-        "sp500_software": 5.15,
-        "big_saas_outside": 22.34,
-        "gsi": -28.33
+        "sp500_software": 4.63,
+        "big_saas_outside": 19.43,
+        "gsi": -28.51
       },
-      "igvYtd": 8.34,
-      "spxYtd": 14.0
+      "igvYtd": 7.06,
+      "spxYtd": 13.75
     },
     {
-      "date": "2026-10-09",
-      "medianYtd": -7.97,
+      "date": "2026-10-12",
+      "medianYtd": -7.14,
       "pctUp": 43.9,
       "buckets": {
-        "sp500_software": 6.16,
-        "big_saas_outside": 22.49,
-        "gsi": -25.85
+        "sp500_software": 4.6,
+        "big_saas_outside": 22.7,
+        "gsi": -25.25
       },
-      "igvYtd": 9.81,
-      "spxYtd": 13.9
+      "igvYtd": 8.46,
+      "spxYtd": 13.83
     },
     {
-      "date": "2026-10-14",
-      "medianYtd": -7.32,
-      "pctUp": 42.1,
-      "buckets": {
-        "sp500_software": -0.1,
-        "big_saas_outside": 20.28,
-        "gsi": -21.8
-      },
-      "igvYtd": 4.92,
-      "spxYtd": 12.55
-    },
-    {
-      "date": "2026-10-19",
-      "medianYtd": -5.15,
+      "date": "2026-10-15",
+      "medianYtd": -2.56,
       "pctUp": 43.9,
       "buckets": {
-        "sp500_software": -1.42,
-        "big_saas_outside": 18.81,
-        "gsi": -17.25
+        "sp500_software": 0.76,
+        "big_saas_outside": 25.56,
+        "gsi": -18.05
       },
-      "igvYtd": 3.3,
-      "spxYtd": 12.13
+      "igvYtd": 6.82,
+      "spxYtd": 12.91
     },
     {
-      "date": "2026-10-22",
-      "medianYtd": 1.15,
+      "date": "2026-10-20",
+      "medianYtd": -2.91,
+      "pctUp": 45.6,
+      "buckets": {
+        "sp500_software": 1.42,
+        "big_saas_outside": 24.97,
+        "gsi": -15.32
+      },
+      "igvYtd": 4.22,
+      "spxYtd": 12.45
+    },
+    {
+      "date": "2026-10-23",
+      "medianYtd": 1.59,
       "pctUp": 52.6,
       "buckets": {
         "sp500_software": 2.04,
-        "big_saas_outside": 29.07,
-        "gsi": -11.75
+        "big_saas_outside": 32.43,
+        "gsi": -11.64
       },
-      "igvYtd": 5.96,
-      "spxYtd": 11.74
+      "igvYtd": 7.79,
+      "spxYtd": 11.16
     },
     {
       "date": "2026-10-27",
@@ -4333,112 +4333,112 @@
       "spxYtd": 10.52
     },
     {
-      "date": "2026-11-03",
-      "medianYtd": -1.44,
-      "pctUp": 49.1,
+      "date": "2026-11-04",
+      "medianYtd": 2.59,
+      "pctUp": 56.1,
       "buckets": {
-        "sp500_software": 4.3,
-        "big_saas_outside": 21.2,
-        "gsi": -19.22
+        "sp500_software": 2.29,
+        "big_saas_outside": 23.59,
+        "gsi": -17.6
       },
-      "igvYtd": 0.06,
-      "spxYtd": 10.36
+      "igvYtd": 0.93,
+      "spxYtd": 12.1
     },
     {
-      "date": "2026-11-06",
-      "medianYtd": -0.7,
-      "pctUp": 49.1,
-      "buckets": {
-        "sp500_software": -2.36,
-        "big_saas_outside": 18.63,
-        "gsi": -18.93
-      },
-      "igvYtd": -3.63,
-      "spxYtd": 7.56
-    },
-    {
-      "date": "2026-11-11",
-      "medianYtd": 0.39,
+      "date": "2026-11-09",
+      "medianYtd": 0.67,
       "pctUp": 52.6,
       "buckets": {
-        "sp500_software": 1.86,
-        "big_saas_outside": 20.33,
-        "gsi": -18.78
+        "sp500_software": 0.09,
+        "big_saas_outside": 20.98,
+        "gsi": -19.99
       },
-      "igvYtd": -0.36,
-      "spxYtd": 11.09
+      "igvYtd": -1.11,
+      "spxYtd": 10.08
     },
     {
-      "date": "2026-11-16",
-      "medianYtd": -1.97,
-      "pctUp": 45.6,
+      "date": "2026-11-12",
+      "medianYtd": -1.08,
+      "pctUp": 49.1,
       "buckets": {
-        "sp500_software": -2.26,
-        "big_saas_outside": 18.23,
-        "gsi": -19.29
+        "sp500_software": 1.72,
+        "big_saas_outside": 21.82,
+        "gsi": -18.27
       },
-      "igvYtd": -3.51,
-      "spxYtd": 8.14
+      "igvYtd": -1.12,
+      "spxYtd": 10.7
     },
     {
-      "date": "2026-11-19",
-      "medianYtd": -6.74,
+      "date": "2026-11-17",
+      "medianYtd": -5.3,
       "pctUp": 43.9,
       "buckets": {
-        "sp500_software": -7.27,
-        "big_saas_outside": 13.21,
-        "gsi": -24.28
+        "sp500_software": -6.06,
+        "big_saas_outside": 15.77,
+        "gsi": -22.21
       },
-      "igvYtd": -6.34,
-      "spxYtd": 4.63
+      "igvYtd": -6.69,
+      "spxYtd": 7.03
     },
     {
-      "date": "2026-11-24",
-      "medianYtd": -3.57,
+      "date": "2026-11-20",
+      "medianYtd": -8.14,
+      "pctUp": 42.1,
+      "buckets": {
+        "sp500_software": -9.28,
+        "big_saas_outside": 10.52,
+        "gsi": -23.2
+      },
+      "igvYtd": -10.66,
+      "spxYtd": 0.76
+    },
+    {
+      "date": "2026-11-25",
+      "medianYtd": -2.29,
       "pctUp": 46.6,
       "buckets": {
-        "sp500_software": -4.21,
-        "big_saas_outside": 16.21,
-        "gsi": -19.45
+        "sp500_software": -3.06,
+        "big_saas_outside": 14.56,
+        "gsi": -17.87
       },
-      "igvYtd": -7.07,
-      "spxYtd": 5.0
+      "igvYtd": -7.39,
+      "spxYtd": 4.73
     },
     {
-      "date": "2026-11-27",
-      "medianYtd": -1.08,
-      "pctUp": 48.3,
-      "buckets": {
-        "sp500_software": -2.58,
-        "big_saas_outside": 18.28,
-        "gsi": -16.85
-      },
-      "igvYtd": -4.94,
-      "spxYtd": 6.4
-    },
-    {
-      "date": "2026-12-02",
-      "medianYtd": 0.77,
-      "pctUp": 51.7,
-      "buckets": {
-        "sp500_software": -2.25,
-        "big_saas_outside": 21.61,
-        "gsi": -17.41
-      },
-      "igvYtd": -2.14,
-      "spxYtd": 7.91
-    },
-    {
-      "date": "2026-12-07",
-      "medianYtd": -0.42,
+      "date": "2026-11-30",
+      "medianYtd": -0.49,
       "pctUp": 50.0,
       "buckets": {
-        "sp500_software": -4.48,
-        "big_saas_outside": 24.16,
-        "gsi": -13.87
+        "sp500_software": -2.93,
+        "big_saas_outside": 19.34,
+        "gsi": -15.96
       },
-      "igvYtd": -3.74,
-      "spxYtd": 5.31
+      "igvYtd": -3.75,
+      "spxYtd": 7.09
+    },
+    {
+      "date": "2026-12-03",
+      "medianYtd": -0.15,
+      "pctUp": 50.0,
+      "buckets": {
+        "sp500_software": -2.72,
+        "big_saas_outside": 23.29,
+        "gsi": -16.91
+      },
+      "igvYtd": -0.34,
+      "spxYtd": 7.98
+    },
+    {
+      "date": "2026-12-08",
+      "medianYtd": 1.91,
+      "pctUp": 53.4,
+      "buckets": {
+        "sp500_software": -1.99,
+        "big_saas_outside": 27.86,
+        "gsi": -13.79
+      },
+      "igvYtd": 0.05,
+      "spxYtd": 5.81
     },
     {
       "date": "2026-12-10",
@@ -4453,61 +4453,61 @@
       "spxYtd": 2.74
     },
     {
-      "date": "2026-12-14",
-      "medianYtd": -4.15,
-      "pctUp": 44.8,
+      "date": "2026-12-15",
+      "medianYtd": -6.64,
+      "pctUp": 43.1,
       "buckets": {
-        "sp500_software": -5.63,
-        "big_saas_outside": 19.9,
-        "gsi": -15.49
+        "sp500_software": -7.76,
+        "big_saas_outside": 22.05,
+        "gsi": -14.99
       },
-      "igvYtd": -6.43,
-      "spxYtd": 1.84
+      "igvYtd": -5.85,
+      "spxYtd": 0.51
     },
     {
-      "date": "2026-12-17",
-      "medianYtd": -2.91,
-      "pctUp": 46.6,
+      "date": "2026-12-18",
+      "medianYtd": -1.21,
+      "pctUp": 50.0,
       "buckets": {
-        "sp500_software": -3.82,
-        "big_saas_outside": 22.31,
-        "gsi": -19.36
+        "sp500_software": -1.75,
+        "big_saas_outside": 22.08,
+        "gsi": -17.9
       },
-      "igvYtd": -1.37,
-      "spxYtd": 4.93
+      "igvYtd": 1.78,
+      "spxYtd": 6.46
     },
     {
-      "date": "2026-12-22",
-      "medianYtd": -2.27,
-      "pctUp": 46.6,
-      "buckets": {
-        "sp500_software": -8.41,
-        "big_saas_outside": 26.58,
-        "gsi": -18.13
-      },
-      "igvYtd": 0.87,
-      "spxYtd": 6.7
-    },
-    {
-      "date": "2026-12-28",
-      "medianYtd": -0.91,
+      "date": "2026-12-23",
+      "medianYtd": -1.58,
       "pctUp": 48.3,
       "buckets": {
-        "sp500_software": -7.87,
-        "big_saas_outside": 25.93,
-        "gsi": -19.44
+        "sp500_software": -8.63,
+        "big_saas_outside": 25.98,
+        "gsi": -19.2
       },
-      "igvYtd": 1.57,
-      "spxYtd": 8.17
+      "igvYtd": 0.95,
+      "spxYtd": 7.58
     },
     {
-      "date": "2026-12-31",
+      "date": "2026-12-29",
+      "medianYtd": -1.27,
+      "pctUp": 48.3,
+      "buckets": {
+        "sp500_software": -7.42,
+        "big_saas_outside": 26.82,
+        "gsi": -20.14
+      },
+      "igvYtd": 2.01,
+      "spxYtd": 7.8
+    },
+    {
+      "date": "2027-01-01",
       "medianYtd": -2.12,
       "pctUp": 46.6,
       "buckets": {
         "sp500_software": -9.11,
         "big_saas_outside": 26.03,
-        "gsi": -18.58
+        "gsi": -19.0
       },
       "igvYtd": 2.07,
       "spxYtd": 5.94
